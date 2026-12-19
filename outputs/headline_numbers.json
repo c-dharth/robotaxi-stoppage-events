@@ -1,0 +1,77 @@
+{
+  "quarters_covered": "2025Q1 to 2026Q3",
+  "n_template_tables_audited": 210,
+  "n_reports_new_template": 24,
+  "n_reports_stoppage_required": 22,
+  "n_required_reports_with_service": 18,
+  "stoppage_incident_status_required": {
+    "Whole table withheld": 11,
+    "No records": 5,
+    "Fully redacted": 5,
+    "Partially redacted": 1
+  },
+  "stoppage_fleet_status_required": {
+    "Fully redacted": 15,
+    "No records": 5,
+    "Not filed": 2
+  },
+  "required_reports_with_usable_stoppage_incident": 0,
+  "required_reports_with_usable_stoppage_fleet": 0,
+  "trips_in_required_reports": 22844247.0,
+  "vmt_in_required_reports": 156477438.37000003,
+  "trips_with_usable_stoppage_data": 0.0,
+  "waymo_deployment_first_month": "2025-01",
+  "waymo_deployment_first_month_trips": 550457.0,
+  "waymo_deployment_first_month_vmt": 3481697.9299999997,
+  "waymo_deployment_last_month": "2026-09",
+  "waymo_deployment_last_month_trips": 1528823.0,
+  "waymo_deployment_last_month_vmt": 13122059.75,
+  "waymo_deployment_total_trips": 22686943.0,
+  "waymo_deployment_total_vmt": 154506949.97,
+  "share_public_fields_driverless": {
+    "Waymo Trips": 0.3793103448275862,
+    "Waymo Month-Level": 1.0,
+    "Waymo Monthly Tract": 0.3333333333333333,
+    "Waymo Incidents-Complaints": 0.574585635359116,
+    "Waymo Incidents-Location": 0.75,
+    "Waymo Stoppage-Incident": 0.0,
+    "Waymo Stoppage-Fleet": 0.0,
+    "Waymo Chargers": 0.0,
+    "Waymo Charging-Sessions": 0.0,
+    "Zoox Trips": 0.3333333333333333,
+    "Zoox Month-Level": 1.0,
+    "Zoox Monthly Tract": 0.0,
+    "Zoox Incidents-Complaints": 0.5306122448979592,
+    "Zoox Incidents-Location": 0.5,
+    "Zoox Stoppage-Incident": 0.0,
+    "Zoox Stoppage-Fleet": 0.0,
+    "Zoox Chargers": 0.0,
+    "Zoox Charging-Sessions": 0.0
+  },
+  "n_tables_whole_withheld": 11,
+  "n_tables_fully_redacted": 48,
+  "n_tables_public": 24,
+  "n_tables_partially_redacted": 63,
+  "n_tables_no_records": 64,
+  "n_integrity_issues": 31,
+  "integrity_issue_types": {
+    "Whole table replaced instead of cell-level redaction": 11,
+    "Withheld table keeps one line per record (record count visible)": 10,
+    "N fields shown in a substantial share of rows after being fully redacted in earlier quarters (redaction failure)": 3,
+    "N column headers replaced with 'Redacted'": 2,
+    "Withheld table still contains values": 2,
+    "N fields shown in a few stray rows after being fully redacted in earlier quarters (likely misaligned rows)": 2,
+    "Excel workbook published with a .csv extension": 1
+  },
+  "claims": {
+    "n_filings_with_declaration": 15,
+    "n_claiming_stoppage_incident": 15,
+    "n_claiming_stoppage_fleet": 15,
+    "n_claiming_row_count": 13,
+    "n_claiming_month_level": 0
+  },
+  "archives_unreadable": [
+    "dc6e77e0-AV_Pilot_2026Q2",
+    "f30dd4ce-AV_Pilot_2025Q4"
+  ]
+}

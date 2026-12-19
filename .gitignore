@@ -1,0 +1,10 @@
+data/raw
+data/raw/
+src/cpuc_audit/csvscan
+__pycache__/
+*.pyc
+.pytest_cache/
+paper/*.aux
+paper/*.log
+paper/*.out
+.DS_Store

@@ -1,0 +1,211 @@
+program,quarter,operator,service,table,table_status,n_fields,fields_public,fields_partial,fields_redacted,fields_withheld,fields_empty,header_names_redacted,residual_values_in_withheld_table,withheld_table_keeps_row_lines,disguised_excel_file,n_files
+Deployment,2025Q1,Waymo,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Deployment,2025Q1,Waymo,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Deployment,2025Q1,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,28,0,21,0,0,0,False,False,False,5
+Deployment,2025Q1,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Deployment,2025Q1,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Deployment,2025Q1,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Deployment,2025Q1,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Deployment,2025Q1,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,False,False,1
+Deployment,2025Q1,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,2
+Deployment,2025Q2,Waymo,Drivered,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Incidents-Complaints,No records,49,0,0,0,0,49,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Incidents-Location,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Month-Level,No records,12,0,0,0,0,12,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Monthly Tract,No records,3,0,0,0,0,3,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Stoppage-Fleet,No records,7,0,0,0,0,7,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Stoppage-Incident,No records,26,0,0,0,0,26,0,False,False,False,1
+Deployment,2025Q2,Waymo,Drivered,Trips,No records,35,0,0,0,0,35,0,False,False,False,1
+Deployment,2025Q2,Waymo,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Deployment,2025Q2,Waymo,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Deployment,2025Q2,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,29,0,20,0,0,0,False,False,False,6
+Deployment,2025Q2,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Deployment,2025Q2,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Deployment,2025Q2,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Deployment,2025Q2,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Deployment,2025Q2,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Deployment,2025Q2,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,3
+Deployment,2025Q3,Waymo,Drivered,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Incidents-Complaints,No records,49,0,0,0,0,49,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Incidents-Location,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Month-Level,No records,12,0,0,0,0,12,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Monthly Tract,No records,3,0,0,0,0,3,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Stoppage-Fleet,No records,7,0,0,0,0,7,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Stoppage-Incident,No records,26,0,0,0,0,26,0,False,False,False,1
+Deployment,2025Q3,Waymo,Drivered,Trips,No records,35,0,0,0,0,35,0,False,False,False,1
+Deployment,2025Q3,Waymo,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Deployment,2025Q3,Waymo,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Deployment,2025Q3,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,28,0,21,0,0,0,False,False,False,6
+Deployment,2025Q3,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Deployment,2025Q3,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Deployment,2025Q3,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Deployment,2025Q3,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Deployment,2025Q3,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Deployment,2025Q3,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,3
+Deployment,2025Q4,Waymo,Drivered,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Incidents-Complaints,No records,49,0,0,0,0,49,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Incidents-Location,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Month-Level,No records,12,0,0,0,0,12,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Monthly Tract,No records,3,0,0,0,0,3,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Stoppage-Fleet,No records,7,0,0,0,0,7,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Stoppage-Incident,No records,26,0,0,0,0,26,0,False,False,False,1
+Deployment,2025Q4,Waymo,Drivered,Trips,No records,35,0,0,0,0,35,0,False,False,False,1
+Deployment,2025Q4,Waymo,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Deployment,2025Q4,Waymo,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,Partially redacted,50,29,0,20,0,1,0,False,False,False,7
+Deployment,2025Q4,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Deployment,2025Q4,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Deployment,2025Q4,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Deployment,2025Q4,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Deployment,2025Q4,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Deployment,2025Q4,Waymo,Driverless,Trips,Partially redacted,36,11,0,18,0,7,0,False,False,False,4
+Deployment,2026Q1,Waymo,Drivered,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Incidents-Complaints,No records,49,0,0,0,0,49,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Incidents-Location,No records,4,0,0,0,0,4,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Month-Level,No records,12,0,0,0,0,12,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Monthly Tract,No records,3,0,0,0,0,3,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Stoppage-Fleet,No records,7,0,0,0,0,7,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Stoppage-Incident,No records,26,0,0,0,0,26,0,False,False,False,1
+Deployment,2026Q1,Waymo,Drivered,Trips,No records,35,0,0,0,0,35,0,False,False,False,1
+Deployment,2026Q1,Waymo,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Deployment,2026Q1,Waymo,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,28,0,21,0,0,0,False,False,False,7
+Deployment,2026Q1,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Deployment,2026Q1,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Deployment,2026Q1,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Deployment,2026Q1,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Deployment,2026Q1,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Deployment,2026Q1,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,5
+Deployment,2026Q2,Waymo,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Deployment,2026Q2,Waymo,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,27,3,19,0,0,0,False,False,False,7
+Deployment,2026Q2,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Deployment,2026Q2,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Deployment,2026Q2,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Deployment,2026Q2,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Deployment,2026Q2,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Deployment,2026Q2,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,5
+Deployment,2026Q3,Waymo,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Deployment,2026Q3,Waymo,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,Partially redacted,55,29,0,26,0,0,6,False,False,False,8
+Deployment,2026Q3,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Deployment,2026Q3,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Deployment,2026Q3,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Deployment,2026Q3,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Deployment,2026Q3,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,True,True,False,1
+Deployment,2026Q3,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,5
+Pilot,2025Q2,Waymo,Driverless,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Pilot,2025Q2,Waymo,Driverless,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2025Q2,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,28,0,20,0,1,0,False,False,False,3
+Pilot,2025Q2,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Pilot,2025Q2,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2025Q2,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Pilot,2025Q2,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2025Q2,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Pilot,2025Q2,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,True,1
+Pilot,2025Q2,Zoox,Drivered,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Incidents-Complaints,No records,49,0,0,0,0,49,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Incidents-Location,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Monthly Tract,No records,3,0,0,0,0,3,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Stoppage-Fleet,No records,7,0,0,0,0,7,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Stoppage-Incident,No records,26,0,0,0,0,26,0,False,False,False,1
+Pilot,2025Q2,Zoox,Drivered,Trips,No records,35,0,0,0,0,35,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Incidents-Complaints,Partially redacted,49,26,0,23,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Incidents-Location,Partially redacted,4,2,0,2,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Monthly Tract,Fully redacted,3,0,0,3,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Stoppage-Incident,Fully redacted,26,0,0,26,0,0,0,False,False,False,1
+Pilot,2025Q2,Zoox,Driverless,Trips,Partially redacted,35,9,0,18,0,8,0,False,False,False,1
+Pilot,2025Q3,Waymo,Driverless,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Pilot,2025Q3,Waymo,Driverless,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2025Q3,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,28,0,20,0,1,0,False,False,False,3
+Pilot,2025Q3,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Pilot,2025Q3,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2025Q3,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Pilot,2025Q3,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2025Q3,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Pilot,2025Q3,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Incidents-Complaints,No records,49,0,0,0,0,49,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Incidents-Location,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Monthly Tract,No records,3,0,0,0,0,3,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Stoppage-Fleet,No records,7,0,0,0,0,7,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Stoppage-Incident,No records,26,0,0,0,0,26,0,False,False,False,1
+Pilot,2025Q3,Zoox,Drivered,Trips,No records,35,0,0,0,0,35,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Incidents-Complaints,Partially redacted,49,26,0,23,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Incidents-Location,Partially redacted,4,2,0,2,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Monthly Tract,Fully redacted,3,0,0,3,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Stoppage-Incident,Fully redacted,26,0,0,26,0,0,0,False,False,False,1
+Pilot,2025Q3,Zoox,Driverless,Trips,Partially redacted,35,9,0,18,0,8,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Incidents-Complaints,Public,49,49,0,0,0,0,0,False,False,False,3
+Pilot,2026Q1,Waymo,Drivered,Incidents-Location,Public,4,4,0,0,0,0,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Monthly Tract,Public,3,3,0,0,0,0,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Stoppage-Fleet,No records,7,0,0,0,0,7,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Stoppage-Incident,No records,26,0,0,0,0,26,0,False,False,False,1
+Pilot,2026Q1,Waymo,Drivered,Trips,Public,35,26,0,0,0,9,0,False,False,False,1
+Pilot,2026Q1,Waymo,Driverless,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Pilot,2026Q1,Waymo,Driverless,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2026Q1,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,29,0,20,0,0,0,False,False,False,3
+Pilot,2026Q1,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Pilot,2026Q1,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2026Q1,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Pilot,2026Q1,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2026Q1,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,False,True,False,1
+Pilot,2026Q1,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,0,False,False,False,1
+Pilot,2026Q1,Zoox,Drivered,Incidents-Complaints,Partially redacted,49,26,0,23,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Drivered,Incidents-Location,Partially redacted,4,2,0,2,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Drivered,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Drivered,Monthly Tract,Fully redacted,3,0,0,3,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Drivered,Stoppage-Incident,Fully redacted,26,0,0,26,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Drivered,Trips,Partially redacted,35,9,0,18,0,8,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Incidents-Complaints,Partially redacted,49,26,0,23,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Incidents-Location,Partially redacted,4,2,0,2,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Monthly Tract,Fully redacted,3,0,0,3,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Stoppage-Incident,Fully redacted,26,0,0,26,0,0,0,False,False,False,1
+Pilot,2026Q1,Zoox,Driverless,Trips,Partially redacted,35,9,0,18,0,8,0,False,False,False,1
+Pilot,2026Q3,Waymo,Driverless,Chargers,No records,6,0,0,0,0,6,0,False,False,False,1
+Pilot,2026Q3,Waymo,Driverless,Charging-Sessions,No records,4,0,0,0,0,4,0,False,False,False,1
+Pilot,2026Q3,Waymo,Driverless,Incidents-Complaints,Partially redacted,49,29,0,20,0,0,0,False,False,False,3
+Pilot,2026Q3,Waymo,Driverless,Incidents-Location,Partially redacted,4,3,0,1,0,0,0,False,False,False,1
+Pilot,2026Q3,Waymo,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2026Q3,Waymo,Driverless,Monthly Tract,Partially redacted,3,1,0,2,0,0,0,False,False,False,1
+Pilot,2026Q3,Waymo,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2026Q3,Waymo,Driverless,Stoppage-Incident,Whole table withheld,26,0,0,0,26,0,0,True,True,False,1
+Pilot,2026Q3,Waymo,Driverless,Trips,Partially redacted,35,11,0,18,0,6,3,False,False,False,1
+Pilot,2026Q3,Zoox,Drivered,Incidents-Complaints,Partially redacted,49,26,19,4,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Drivered,Incidents-Location,Partially redacted,4,2,0,2,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Drivered,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Drivered,Monthly Tract,Fully redacted,3,0,0,3,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Drivered,Stoppage-Incident,Fully redacted,26,0,0,26,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Drivered,Trips,Partially redacted,35,9,0,18,0,8,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Chargers,Fully redacted,6,0,0,6,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Charging-Sessions,Fully redacted,4,0,0,4,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Incidents-Complaints,Partially redacted,49,26,0,23,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Incidents-Location,Partially redacted,4,2,0,2,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Month-Level,Public,12,12,0,0,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Monthly Tract,Fully redacted,3,0,0,3,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Stoppage-Fleet,Fully redacted,7,0,0,7,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Stoppage-Incident,Partially redacted,26,0,18,8,0,0,0,False,False,False,1
+Pilot,2026Q3,Zoox,Driverless,Trips,Partially redacted,35,9,18,0,0,8,0,False,False,False,1

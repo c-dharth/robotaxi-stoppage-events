@@ -1,0 +1,108 @@
+"""Write paper/numbers.tex: every number in the paper as a LaTeX macro.
+
+The paper never types a number by hand. Re-running the pipeline and then this
+script updates every figure in the text, so the paper cannot drift from the data.
+"""
+
+import json
+from pathlib import Path
+
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "outputs"
+h = json.loads((OUT / "headline_numbers.json").read_text())
+reports = pd.read_csv(OUT / "tables" / "report_summary.csv")
+audit = pd.read_csv(OUT / "tables" / "table_audit.csv")
+flags = pd.read_csv(OUT / "tables" / "integrity_flags.csv")
+inventory = pd.read_csv(OUT / "tables" / "file_inventory.csv")
+
+served = reports[reports["stoppage_reporting_required"] & (reports["trips"] > 0)]
+si = served["status_Stoppage-Incident"].value_counts()
+sf = served["status_Stoppage-Fleet"].value_counts()
+shares = h["share_public_fields_driverless"]
+
+
+def words(n: int) -> str:
+    names = "zero one two three four five six seven eight nine ten eleven twelve".split()
+    return names[n] if 0 <= n < len(names) else f"{n:,}"
+
+
+def millions(x: float, d: int = 1) -> str:
+    return f"{x / 1e6:.{d}f}"
+
+
+def pct(x: float) -> str:
+    return f"{round(100 * x):d}\\%"
+
+
+def count_issue(prefix: str) -> int:
+    return int(flags["issue"].str.contains(prefix, regex=False).sum())
+
+
+macros = {
+    "NArchivesRead": str(inventory["archive"].nunique()),
+    "NArchivesUnreadable": words(len(h["archives_unreadable"])),
+    "NFilesSheets": f"{len(inventory):,}",
+    "NTemplateTables": str(h["n_template_tables_audited"]),
+    "NReports": str(h["n_reports_new_template"]),
+    "NReportsRequired": str(h["n_reports_stoppage_required"]),
+    "NReportsServed": str(h["n_required_reports_with_service"]),
+    "NUsableStoppageIncident": words(h["required_reports_with_usable_stoppage_incident"]),
+    "NUsableStoppageFleet": words(h["required_reports_with_usable_stoppage_fleet"]),
+    "SIWithheld": str(int(si.get("Whole table withheld", 0))),
+    "SIFullyRedacted": words(int(si.get("Fully redacted", 0))),
+    "SIPartial": words(int(si.get("Partially redacted", 0))),
+    "SINoRecords": words(int(si.get("No records", 0))),
+    "SFFullyRedacted": str(int(sf.get("Fully redacted", 0))),
+    "SFNotFiled": words(int(sf.get("Not filed", 0))),
+    "SFNoRecords": words(int(sf.get("No records", 0))),
+    "TripsServedM": millions(h["trips_in_required_reports"]),
+    "VMTServedM": millions(h["vmt_in_required_reports"]),
+    "WaymoTripsM": millions(h["waymo_deployment_total_trips"]),
+    "WaymoVMTM": millions(h["waymo_deployment_total_vmt"]),
+    "WaymoFirstTrips": f"{h['waymo_deployment_first_month_trips']:,.0f}",
+    "WaymoLastTrips": f"{h['waymo_deployment_last_month_trips']:,.0f}",
+    "WaymoFirstVMTM": millions(h["waymo_deployment_first_month_vmt"], 2),
+    "WaymoLastVMTM": millions(h["waymo_deployment_last_month_vmt"], 2),
+    "WaymoTripGrowth": f"{h['waymo_deployment_last_month_trips'] / h['waymo_deployment_first_month_trips']:.1f}",
+    "WaymoVMTGrowth": f"{h['waymo_deployment_last_month_vmt'] / h['waymo_deployment_first_month_vmt']:.1f}",
+    "TablesPublic": str(h["n_tables_public"]),
+    "TablesPartial": str(h["n_tables_partially_redacted"]),
+    "TablesFully": str(h["n_tables_fully_redacted"]),
+    "TablesWithheld": str(h["n_tables_whole_withheld"]),
+    "TablesNoRecords": str(h["n_tables_no_records"]),
+    "NIssues": str(h["n_integrity_issues"]),
+    "IssueWholeTable": words(count_issue("Whole table replaced")),
+    "IssueRowLines": words(count_issue("keeps one line per record")),
+    "IssueResidual": words(count_issue("still contains values")),
+    "IssueFailure": words(count_issue("(redaction failure)")),
+    "IssueStray": words(count_issue("(likely misaligned rows)")),
+    "IssueHeaders": words(count_issue("column headers replaced")),
+    "IssueDisguised": words(count_issue(".csv extension")),
+    "NFilings": words(h["claims"]["n_filings_with_declaration"]),
+    "NClaimStoppage": words(h["claims"]["n_claiming_stoppage_incident"]),
+    "NClaimRowCount": words(h["claims"]["n_claiming_row_count"]),
+    "NClaimMonthLevel": words(h["claims"]["n_claiming_month_level"]),
+    "WaymoTripsShare": pct(shares["Waymo Trips"]),
+    "WaymoTractShare": pct(shares["Waymo Monthly Tract"]),
+    "WaymoIncShare": pct(shares["Waymo Incidents-Complaints"]),
+    "WaymoLocShare": pct(shares["Waymo Incidents-Location"]),
+    "ZooxTripsShare": pct(shares["Zoox Trips"]),
+    "ZooxTractShare": pct(shares["Zoox Monthly Tract"]),
+    "ZooxIncShare": pct(shares["Zoox Incidents-Complaints"]),
+    "ZooxLocShare": pct(shares["Zoox Incidents-Location"]),
+}
+
+# Every count written as a word also gets a digit form (\\XNum) for tables.
+WORDS = "zero one two three four five six seven eight nine ten eleven twelve".split()
+for k, v in list(macros.items()):
+    if v in WORDS:
+        macros[k + "Num"] = str(WORDS.index(v))
+    elif v.replace(",", "").isdigit():
+        macros[k + "Num"] = v
+
+lines = ["% Generated by paper/make_numbers.py from outputs/. Do not edit by hand."]
+lines += [f"\\newcommand{{\\{k}}}{{{v}}}" for k, v in macros.items()]
+(Path(__file__).parent / "numbers.tex").write_text("\n".join(lines) + "\n")
+print("\n".join(lines))

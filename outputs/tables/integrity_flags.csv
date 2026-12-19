@@ -1,0 +1,32 @@
+program,quarter,operator,service,table,issue
+Deployment,2025Q1,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Deployment,2025Q2,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Deployment,2025Q2,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Deployment,2025Q3,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Deployment,2025Q3,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Deployment,2025Q4,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Deployment,2025Q4,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Deployment,2026Q1,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Deployment,2026Q1,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Deployment,2026Q2,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Deployment,2026Q2,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,6 column headers replaced with 'Redacted'
+Deployment,2026Q3,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Deployment,2026Q3,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Deployment,2026Q3,Waymo,Driverless,Stoppage-Incident,Withheld table still contains values
+Pilot,2025Q2,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Pilot,2025Q2,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Pilot,2025Q2,Waymo,Driverless,Trips,Excel workbook published with a .csv extension
+Pilot,2025Q3,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Pilot,2025Q3,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Pilot,2026Q1,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Pilot,2026Q1,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Pilot,2026Q3,Waymo,Driverless,Stoppage-Incident,Whole table replaced instead of cell-level redaction
+Pilot,2026Q3,Waymo,Driverless,Stoppage-Incident,Withheld table keeps one line per record (record count visible)
+Pilot,2026Q3,Waymo,Driverless,Stoppage-Incident,Withheld table still contains values
+Pilot,2026Q3,Waymo,Driverless,Trips,3 column headers replaced with 'Redacted'
+Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,2 fields shown in a few stray rows after being fully redacted in earlier quarters (likely misaligned rows)
+Pilot,2026Q3,Zoox,Drivered,Incidents-Complaints,19 fields shown in a substantial share of rows after being fully redacted in earlier quarters (redaction failure)
+Pilot,2026Q3,Zoox,Driverless,Stoppage-Incident,18 fields shown in a substantial share of rows after being fully redacted in earlier quarters (redaction failure)
+Pilot,2026Q3,Zoox,Driverless,Trips,17 fields shown in a substantial share of rows after being fully redacted in earlier quarters (redaction failure)
+Pilot,2026Q3,Zoox,Driverless,Trips,1 fields shown in a few stray rows after being fully redacted in earlier quarters (likely misaligned rows)

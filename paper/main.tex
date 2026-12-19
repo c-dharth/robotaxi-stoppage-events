@@ -1,0 +1,407 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\usepackage[font=small,labelfont=bf]{caption}
+\input{numbers.tex}
+
+\title{Mandated but Unseen: An Audit of Public Disclosure in\\
+California's Robotaxi Stoppage-Event Reporting, 2025--2026}
+\author{Siddhartha Vaddempudi\\
+\small Independent researcher\\
+\small \texttt{vh.siddu17@gmail.com}}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Since 2025, the California Public Utilities Commission (CPUC) has required
+robotaxi operators to report \emph{stoppage events}: occasions when an
+autonomous vehicle stops and cannot continue without outside help. These events
+can block traffic, transit and emergency responders, and they matter to the
+public alongside collisions. The reports are posted online, but operators
+may ask for parts of them to be kept confidential, and the claimed fields are
+redacted while the claims are reviewed. This paper measures how much of the
+mandated data actually reaches the public. We audit every field of
+\NTemplateTables{} reporting tables in \NReports{} operator reports from the
+first quarter of 2025 through the third quarter of 2026. Of the \NReportsServed{}
+reports that were required to include stoppage data and covered real service,
+\NUsableStoppageIncident{} published usable incident-level stoppage data and
+\NUsableStoppageFleet{} published usable fleet-level summaries, although those
+reports cover \TripsServedM{} million passenger trips and \VMTServedM{} million
+vehicle miles. Every confidentiality declaration in the period claims the
+stoppage tables, and most also claim the number of rows, which would reveal how
+many stoppages occurred. Only one table type, monthly service volume, is
+published in full by every operator. We also document \NIssues{} departures from
+clean redaction. These include whole tables replaced by a placeholder instead of
+redacted cell by cell, placeholder files that still reveal record counts, and,
+in one quarter, a redaction step that failed for a substantial share of rows in
+three tables. We
+did not use any data the operators claimed as confidential, and we notified the
+CPUC of the failures before publication. Our open-source audit tool can be
+re-run each quarter.
+\end{abstract}
+
+\section{Introduction}
+
+Driverless ride-hail service in California has grown from a pilot to a
+mass-market service. In the public monthly figures analyzed here, Waymo's
+driverless deployment grew from \WaymoFirstTrips{} trips in January 2025 to
+\WaymoLastTrips{} trips in September 2026, a \WaymoTripGrowth{}-fold increase,
+and its monthly vehicle miles grew \WaymoVMTGrowth{}-fold.
+
+Collisions are the most studied safety outcome for automated vehicles, but they
+are not the only way a driverless vehicle can affect the people around it. A
+robotaxi that stops in a travel lane, a crosswalk or an intersection and cannot
+move on without remote or in-person help can block traffic, transit vehicles
+and emergency responders. Research on recovering immobilized vehicles has relied
+largely on simulation \cite{bao2025} and individual incident case studies
+\cite{nrel2025}; field data on how often vehicles get stuck has not been
+public.
+
+In November 2024 the CPUC adopted Decision 24-11-002, which requires operators
+in its autonomous vehicle passenger programs to report these \emph{stoppage
+events} quarterly, both event by event and as fleet-level summaries
+\cite{cpuc2024d,cpuc2024press}. The CPUC posts the quarterly reports online
+\cite{cpucqr}. Operators may, however, ask for parts of their filings to be
+kept confidential under General Order 66-D, and the CPUC redacts the claimed
+fields in the posted files while it reviews those claims \cite{cpucqr}.
+
+This paper asks a simple question: \emph{of the data California now requires,
+how much can the public actually see?} We answer it with a field-level audit of
+every public table in the CPUC quarterly reports from 2025Q1 to 2026Q3. Our
+contributions are:
+\begin{enumerate}
+  \item a reproducible, field-level measurement of public disclosure in the
+        CPUC robotaxi reports, by operator, table and quarter;
+  \item a comparison of what was redacted with what operators' confidentiality
+        declarations claimed;
+  \item a catalog of redaction-integrity problems, including failures that
+        exposed data the operators had claimed as confidential; and
+  \item an open-source tool that repeats the audit on each new quarter.
+\end{enumerate}
+
+\section{Background}
+
+\paragraph{Programs and reports.} The CPUC runs pilot and deployment programs
+for drivered and driverless autonomous passenger service. Deployment
+participants file expanded quarterly reports, and pilot participants must do
+the same once they exceed 300 passenger trips in a quarter \cite{cpuc2024d}.
+Under the template adopted in Decision 24-11-002, each report consists of nine
+tables: trip-level records (\emph{Trips}), monthly totals (\emph{Month-Level}),
+monthly census-tract totals (\emph{Monthly Tract}), incident records
+(\emph{Incidents-Complaints}), incident counts by tract
+(\emph{Incidents-Location}), stoppage records (\emph{Stoppage-Incident}),
+stoppage summaries (\emph{Stoppage-Fleet}), and electric charger inventory and
+sessions (\emph{Chargers}, \emph{Charging-Sessions}).
+
+\paragraph{Stoppage events.} The decision defines a stoppage event as a stop
+after which the vehicle cannot proceed without outside assistance, which can
+include remote guidance as well as in-person help; the event begins the moment
+the vehicle stops. Events of two minutes or more in passenger service are
+reported individually, with time, duration, location type (curb, travel lane,
+transit lane, bike lane, crosswalk, intersection, rail), passenger presence and
+resolution. Events of 30 seconds or more, and every event that needed in-person
+help, feed fleet-level monthly metrics such as the number of manual
+interventions and median resolution time \cite{cpuc2024d}.
+
+\paragraph{Confidentiality.} Operators claim confidentiality by filing a
+declaration that lists the fields and the legal basis for each claim. The CPUC
+states that fields subject to a claim are redacted in the posted reports while
+claims are under review, and that redacted versions should replace individual
+cells with ``REDACTED'' rather than delete columns \cite{cpucqr}.
+
+\section{Data}
+
+We obtained the CPUC archives for the deployment program (2025Q1--2026Q3) and
+the pilot program (2025Q1--2026Q3). \NArchivesRead{} archives were readable;
+\NArchivesUnreadable{} pilot archives (2025Q4 and 2026Q2) were damaged in
+transfer and are excluded, so pilot results for those quarters are missing.
+The readable archives contain \NFilesSheets{} data files and spreadsheet
+sheets. Some filings use the older pilot template, which has no stoppage
+tables: all pilot filings for 2025Q1, the filings of the smaller pilot
+operators, and Waymo's drivered pilot filings for 2025Q2--Q3. We catalog them
+but exclude them from the audit. The audit covers the \NReports{} operator reports
+filed on the new template (Waymo and Zoox, drivered and driverless), comprising
+\NTemplateTables{} tables.
+
+\section{Method}
+
+\paragraph{Field classification.} For each table we combine all of its file
+parts and classify every substantive field (identifier columns such as operator
+ID, year and month excluded) by what the public can see: \emph{public} (values
+shown, none marked redacted), \emph{partial} (some values marked redacted,
+others shown), \emph{redacted} (every value marked redacted, or the column
+header itself replaced by ``Redacted''), \emph{withheld} (the table replaced by a
+``Data set redacted'' placeholder) or \emph{empty}. Filler values such as
+``NA'' or ``Not applicable'' count as empty.
+
+\paragraph{Table status.} Each table is then \emph{Public}, \emph{Partially
+redacted}, \emph{Fully redacted}, \emph{Whole table withheld} or \emph{No
+records}. A report is \emph{required} to carry stoppage data if it is in the
+deployment program or reports more than 300 trips in the quarter, and
+\emph{served} if its monthly totals show at least one trip. A stoppage table is
+\emph{usable} only if it is published as intended, without redaction. Data
+exposed by a failed redaction is not counted as usable and is not analyzed.
+
+\paragraph{Integrity checks.} We flag tables replaced by a placeholder instead
+of redacted cell by cell; placeholder files that keep one line per record, which
+reveals the record count; placeholder files that still contain values; column
+headers replaced by ``Redacted''; files whose format does not match their
+extension; and fields that were fully redacted in an earlier quarter but are
+shown in a later one. For the last check, a field with more than 5\% of its
+values shown is classed as a redaction failure, and one with fewer as stray
+rows, which in our data reflect misaligned columns rather than disclosure.
+
+\paragraph{Exposure.} Monthly trips and vehicle miles come from the
+\emph{Month-Level} tables, which no operator claimed as confidential. Vehicle
+miles are the sum of the three CPUC mileage periods (waiting for a request,
+driving to a pickup, and carrying a passenger).
+
+\paragraph{Ethics and data handling.} We never read or report the contents of
+fields that an operator claimed as confidential, including data exposed by
+failed redactions, and we do not report record counts for tables whose row
+count was claimed. The audit records only field status, so the published
+outputs contain no claimed data. On 18 December 2026 we notified CPUC staff of
+the redaction failures we had found, before publishing this work.
+
+\paragraph{Implementation.} A single-pass C scanner counts non-empty and
+redacted cells per column in the larger CSV files (the largest exceed 300\,MB),
+and Python handles spreadsheets and the analysis. The scanner's per-column
+counts were checked against pandas on all 186 smaller files and matched in
+every case.
+
+\section{Results}
+
+\subsection{No usable stoppage data}
+
+Of the \NReports{} new-template reports, \NReportsRequired{} were required to
+include stoppage data and \NReportsServed{} of those covered real service.
+Table~\ref{tab:stoppage} and Figure~\ref{fig:grid} summarize their stoppage
+tables. \NUsableStoppageIncident{} of the \NReportsServed{} published usable
+incident-level stoppage data, and \NUsableStoppageFleet{} published usable
+fleet-level summaries. Waymo replaced its incident-level table with a placeholder
+in all \SIWithheld{} of its driverless reports and fully redacted their
+fleet-level summaries; its one served drivered report contained no stoppage
+records. Zoox redacted every field of both tables, except in one report
+(driverless, 2026Q3) where a failed redaction exposed most of the claimed data;
+that table is not counted as usable and was not analyzed. Zoox's drivered pilot
+reports did not include the fleet-level table at all.
+
+\begin{table}[t]
+\centering
+\caption{Status of the stoppage tables in the \NReportsServed{} reports that
+were required to include them and covered real service.}
+\label{tab:stoppage}
+\begin{tabular}{lrr}
+\toprule
+Status & Stoppage-Incident & Stoppage-Fleet \\
+\midrule
+Whole table withheld & \SIWithheldNum & 0 \\
+Fully redacted & \SIFullyRedactedNum & \SFFullyRedactedNum \\
+Partially redacted (failed redaction) & \SIPartialNum & 0 \\
+No records & \SINoRecordsNum & \SFNoRecordsNum \\
+Not filed & 0 & \SFNotFiledNum \\
+\midrule
+Usable & \NUsableStoppageIncidentNum & \NUsableStoppageFleetNum \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These reports cover \TripsServedM{} million passenger trips and
+\VMTServedM{} million vehicle miles (Waymo's driverless deployment alone
+accounts for \WaymoTripsM{} million trips and \WaymoVMTM{} million miles).
+For all of that service, the public record cannot answer how often robotaxis
+got stuck, where, for how long, or how often a person had to come and move the
+vehicle.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../outputs/figures/fig2_stoppage_disclosure_grid.pdf}
+\caption{Status of the stoppage tables by report and quarter. ``Withheld'':
+table replaced by a placeholder. ``Redacted'': every field redacted.
+``Partial*'': claimed confidential in full; shown because redaction failed, and
+not analyzed. Dashes mark quarters with no new-template filing or no readable
+archive.}
+\label{fig:grid}
+\end{figure}
+
+\subsection{What the public can see across all tables}
+
+Of the \NTemplateTables{} tables audited, \TablesPublic{} are public,
+\TablesPartial{} partially redacted, \TablesFully{} fully redacted,
+\TablesWithheld{} withheld and \TablesNoRecords{} contain no records (mostly
+drivered reports with no service). Figure~\ref{fig:fields} shows the share of
+fields the public can see in driverless reports. Monthly totals are the only
+table published in full by both operators. Waymo shows \WaymoTripsShare{} of
+trip-level fields, \WaymoIncShare{} of incident fields and \WaymoLocShare{} of
+incident-by-tract fields; Zoox shows \ZooxTripsShare{}, \ZooxIncShare{} and
+\ZooxLocShare{}. The fields kept public are mostly categorical flags and
+identifiers (collision type, complaint category, fuel type, passenger count),
+while the fields that place an event in time and space (timestamps,
+coordinates, census tracts, vehicle IDs) are redacted. Stoppage and charging tables show no fields at all.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../outputs/figures/fig1_field_disclosure.pdf}
+\caption{Share of substantive fields by public status, driverless reports
+pooled over 2025Q1--2026Q3. Percentages give the share fully public. Zoox's
+partial fields come from the failed 2026Q3 redaction.}
+\label{fig:fields}
+\end{figure}
+
+\subsection{Redactions follow the confidentiality claims}
+
+We found \NFilings{} confidentiality declarations covering the new-template
+filings. All \NClaimStoppage{} claim the stoppage tables, and
+\NClaimRowCount{} explicitly claim the number of rows in the incident-level
+stoppage table, on the ground that it would reveal how many stoppages occurred.
+All claim every other table except monthly totals, which
+\NClaimMonthLevel{} claim. The redactions we observe therefore reflect what
+operators asked for, not CPUC decisions on the merits; the CPUC described the
+claims as under review.
+
+\subsection{Redaction integrity}
+
+We found \NIssues{} departures from clean redaction
+(Table~\ref{tab:integrity}). The most common is method: in \IssueWholeTable{}
+tables, Waymo replaced the stoppage table with a single placeholder line instead
+of redacting cells as the CPUC's posting guidance describes. In \IssueRowLines{}
+of these, the placeholder file still keeps one blank line per record, so the
+record count that the operator claimed as confidential can be read off the
+file; in \IssueResidual{}, one column still contains values. In
+\IssueHeaders{} tables the column headers themselves were replaced by
+``Redacted'', which breaks the shared template. One trip-level file is an Excel
+workbook published with a \texttt{.csv} extension.
+
+In \IssueFailure{} tables from a single filing (Zoox, 2026Q3), fields that the
+operator had fully redacted in every earlier quarter are shown in a substantial
+share of rows. These include trip-level fields that the operator's own
+declaration describes as rider-privacy sensitive. We did not use these values.
+In \IssueStray{} further cases, a handful of rows are out of line with the rest
+of their table, consistent with misaligned columns rather than disclosure.
+
+\begin{table}[t]
+\centering
+\caption{Redaction-integrity issues found in the audited tables.}
+\label{tab:integrity}
+\begin{tabularx}{\linewidth}{Xr}
+\toprule
+Issue & Tables \\
+\midrule
+Whole table replaced by a placeholder instead of cell-level redaction & \IssueWholeTableNum \\
+Placeholder keeps one line per record (claimed record count visible) & \IssueRowLinesNum \\
+Placeholder file still contains values & \IssueResidualNum \\
+Fields shown in a substantial share of rows after full redaction in earlier quarters & \IssueFailureNum \\
+A few stray rows out of line with the rest of the table & \IssueStrayNum \\
+Column headers replaced by ``Redacted'' & \IssueHeadersNum \\
+Excel workbook published with a \texttt{.csv} extension & \IssueDisguisedNum \\
+\midrule
+Total & \NIssuesNum \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{The public baseline}
+
+Monthly totals give the scale of the service that the withheld data describes
+(Figure~\ref{fig:volume}). Waymo's driverless deployment carried
+\WaymoFirstTrips{} trips over \WaymoFirstVMTM{} million vehicle miles in
+January 2025 and \WaymoLastTrips{} trips over \WaymoLastVMTM{} million miles in
+September 2026. Zoox's driverless pilot grew from under a thousand trips a month
+in early 2025 to about fourteen thousand in the third quarter of 2026.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../outputs/figures/fig3_public_service_volume.pdf}
+\caption{Monthly passenger trips from the public Month-Level tables. Gaps in
+the Zoox series are quarters whose archives could not be read.}
+\label{fig:volume}
+\end{figure}
+
+\section{Discussion}
+
+California's stoppage rule was adopted so that the public could understand the
+safety effects of robotaxi service interruptions \cite{cpuc2024press}. For the
+period studied, that goal is not met in the public record: the data exists and
+is filed with the regulator, but none of it is visible. This follows from
+the review process rather than from any single operator: claimed fields are
+redacted while under review, and the CPUC's reporting page described the claims
+for this period as under review.
+
+Two policy options follow from the audit. First, \emph{fleet-level aggregates}
+such as the monthly number of stoppages, the share needing in-person help and
+median resolution time reveal little about routing or rider behavior yet are
+withheld in full; publishing them, perhaps with a delay, would give the public a
+safety signal without event-level detail. Second, \emph{redaction practice}
+should be standardized and checked. Whole-table placeholders that keep one line
+per record defeat the claim they serve, and a failed redaction exposed data
+that the operator itself described as privacy-sensitive. An automated check like
+the one released with this paper could run before each posting.
+
+\paragraph{Limitations.} Two pilot archives could not be read, so pilot
+results for 2025Q4 and 2026Q2 are missing. The audit reflects the files as
+posted when downloaded; the CPUC may revise them. We measure what is visible,
+not whether the claims are justified. ``No records'' cannot distinguish a
+quarter with no qualifying events from a table filed empty. The 5\% threshold
+separating failures from stray rows is a judgment call, although the cases we
+observed lie far from it (about 17\% to 98\% of values shown versus a fraction
+of a percent).
+
+\section{Conclusion}
+
+California requires robotaxi operators to report when their vehicles get stuck,
+but from 2025Q1 to 2026Q3 none of that data reached the public in usable form,
+while the service it describes grew to more than a million trips a month. The
+gap reflects confidentiality claims that remain under review, and redaction
+practices that are inconsistent and in places unreliable. Measuring disclosure
+directly, as this audit does, is a simple way to track whether that changes.
+
+\section*{Data and code availability}
+All code, the field-level audit outputs and the figures are available at
+\url{https://github.com/c-dharth/robotaxi-stoppage-events}. The source data are
+the CPUC's public quarterly reports \cite{cpucqr}; the repository lists each
+archive with its SHA-256 checksum so the audit can be reproduced.
+
+\begin{thebibliography}{9}\small
+\bibitem{cpuc2024d}
+California Public Utilities Commission.
+\newblock Decision 24-11-002: Decision Adopting New Data Reporting Requirements
+for Autonomous Vehicles Deployment and Pilot Programs. Rulemaking 12-12-011.
+\newblock Adopted November 7, 2024; issued November 12, 2024.
+\newblock \url{https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M546/K031/546031802.PDF}
+
+\bibitem{cpuc2024press}
+California Public Utilities Commission.
+\newblock CPUC enhances data reporting requirements for autonomous vehicles.
+\newblock Press release, November 7, 2024.
+\newblock \url{https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M545/K912/545912708.PDF}
+
+\bibitem{cpucqr}
+California Public Utilities Commission.
+\newblock AV Program Quarterly Reporting.
+\newblock \url{https://www.cpuc.ca.gov/regulatory-services/licensing/transportation-licensing-and-analysis-branch/autonomous-vehicle-programs/quarterly-reporting}.
+\newblock Accessed December 2026.
+
+\bibitem{bao2025}
+Z.~Bao and Q.~Li.
+\newblock Large language model-assisted autonomous vehicle recovery from
+immobilization.
+\newblock arXiv:2510.26023, 2025.
+
+\bibitem{nrel2025}
+National Renewable Energy Laboratory.
+\newblock Autonomous vehicle traffic delay incident and rapid response.
+\newblock In \emph{ASCE International Conference on Transportation \&
+Development}, pages 482--492, Glendale, Arizona, 2025. NREL/CP-5400-96154.
+\end{thebibliography}
+
+\end{document}

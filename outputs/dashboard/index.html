@@ -1,0 +1,416 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  .rx { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .rx-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); }
+  .rx-lede { font-size: var(--cds-font-size-heading); margin: 0; max-width: 60ch; line-height: 1.4; }
+  .rx-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-sm) 0 0; }
+  .rx-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--cds-gap-md); }
+  .rx-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+  .rx-kpi-label { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+  .rx-kpi-value { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: var(--cds-gap-xs) 0; font-variant-numeric: tabular-nums; }
+  .rx-kpi-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 0; }
+  .rx-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .rx-head { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); justify-content: space-between; align-items: flex-start; margin-bottom: var(--cds-gap-md); }
+  .rx-scroll { overflow-x: auto; }
+  .rx-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .rx-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .rx-table td { padding: 4px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .rx-table td.rx-rowname { padding: 6px 8px; }
+  .rx-cell { display: block; text-align: center; padding: 5px 6px; border-radius: 4px; }
+  .rx-s-withheld { background: #5c5c5c; color: #fff; }
+  .rx-s-redacted { background: #b3b3b3; color: #191919; }
+  .rx-s-partial { background: #84b9f3; color: #191919; }
+  .rx-s-public { background: #1b64be; color: #fff; }
+  .rx-s-none { background: transparent; color: var(--color-fg-muted); border: 1px solid var(--color-border-line); }
+  .rx-chart { position: relative; min-height: 300px; }
+  .rx-chart svg { display: block; width: 100%; }
+  .rx-chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); }
+  .rx-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 8px; font-size: var(--cds-font-size-caption); color: var(--color-fg); white-space: nowrap; }
+  .rx-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm); }
+  .rx-swatch { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  .rx-note { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: var(--cds-gap-sm) 0 0; max-width: 75ch; }
+  .rx-details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .rx-details p { max-width: 75ch; line-height: 1.5; }
+</style>
+
+<div class="rx">
+  <header id="intro">
+    <h1 class="rx-title">Robotaxi stoppage data: what California publishes</h1>
+    <p class="rx-lede">Of the <b data-draw="ledeServed" data-source="kpis" data-field="served_reports" data-row="0">—</b> robotaxi reports that had to include stoppage data, <b data-draw="ledeUsable" data-source="kpis" data-field="usable_incident" data-row="0">—</b> published it in usable form. Those reports cover <b data-draw="ledeTrips" data-source="kpis" data-field="trips_millions" data-row="0">—</b> million passenger trips.</p>
+    <p class="rx-sub">CPUC quarterly reports, 2025 Q1 to 2026 Q3. Field-level audit by Siddhartha Vaddempudi.</p>
+  </header>
+
+  <section class="rx-kpis" id="kpis">
+    <div class="rx-card" id="kpi-required" data-embeddable>
+      <p class="rx-kpi-label">Reports required to include stoppage data</p>
+      <p class="rx-kpi-value dash-skeleton" data-draw="kpiServed" data-source="kpis" data-field="served_reports" data-row="0">—</p>
+      <p class="rx-kpi-note">Reports with real service, 2025 Q1 to 2026 Q3</p>
+    </div>
+    <div class="rx-card" id="kpi-usable" data-embeddable>
+      <p class="rx-kpi-label">Reports with usable stoppage data</p>
+      <p class="rx-kpi-value dash-skeleton" data-draw="kpiUsable" data-source="kpis" data-field="usable_incident" data-row="0">—</p>
+      <p class="rx-kpi-note">Event-level or fleet-level, published without redaction</p>
+    </div>
+    <div class="rx-card" id="kpi-trips" data-embeddable>
+      <p class="rx-kpi-label">Trips those reports cover</p>
+      <p class="rx-kpi-value dash-skeleton"><span data-draw="kpiTrips" data-source="kpis" data-field="trips_millions" data-row="0">—</span>M</p>
+      <p class="rx-kpi-note"><span data-draw="kpiMiles" data-source="kpis" data-field="miles_millions" data-row="0">—</span>M vehicle miles</p>
+    </div>
+    <div class="rx-card" id="kpi-issues" data-embeddable>
+      <p class="rx-kpi-label">Redaction-integrity issues</p>
+      <p class="rx-kpi-value dash-skeleton" data-draw="kpiIssues" data-source="kpis" data-field="issues" data-row="0">—</p>
+      <p class="rx-kpi-note">Departures from clean, cell-level redaction</p>
+    </div>
+  </section>
+
+  <section class="rx-card" id="stoppage-grid" data-embeddable>
+    <div class="rx-head">
+      <div>
+        <h2 class="rx-h2">Stoppage tables, report by quarter</h2>
+        <p class="rx-note">Each cell is what the public file shows for that report's stoppage table.</p>
+      </div>
+      <select class="dash-select" id="grid-table" aria-label="Stoppage table">
+        <option value="incident">Event-level (Stoppage-Incident)</option>
+        <option value="fleet">Fleet-level (Stoppage-Fleet)</option>
+      </select>
+    </div>
+    <div class="rx-scroll">
+      <table class="rx-table" id="grid-incident" data-source="gridIncident" data-row-key="report">
+        <thead><tr><th data-field="report">Report</th><th data-field="2025Q1">2025 Q1</th><th data-field="2025Q2">2025 Q2</th><th data-field="2025Q3">2025 Q3</th><th data-field="2025Q4">2025 Q4</th><th data-field="2026Q1">2026 Q1</th><th data-field="2026Q2">2026 Q2</th><th data-field="2026Q3">2026 Q3</th></tr></thead>
+        <tbody data-draw="gridIncidentBody"></tbody>
+      </table>
+      <table class="rx-table" id="grid-fleet" data-source="gridFleet" data-row-key="report" hidden>
+        <thead><tr><th data-field="report">Report</th><th data-field="2025Q1">2025 Q1</th><th data-field="2025Q2">2025 Q2</th><th data-field="2025Q3">2025 Q3</th><th data-field="2025Q4">2025 Q4</th><th data-field="2026Q1">2026 Q1</th><th data-field="2026Q2">2026 Q2</th><th data-field="2026Q3">2026 Q3</th></tr></thead>
+        <tbody data-draw="gridFleetBody"></tbody>
+      </table>
+    </div>
+    <div class="rx-legend">
+      <span><span class="rx-swatch rx-s-withheld"></span>Withheld: table replaced by a placeholder</span>
+      <span><span class="rx-swatch rx-s-redacted"></span>Redacted: every field redacted</span>
+      <span><span class="rx-swatch rx-s-partial"></span>Partial: failed redaction of claimed data (not analyzed)</span>
+      <span><span class="rx-swatch rx-s-none"></span>None, not filed, or no report on the new template</span>
+    </div>
+    <p class="rx-note">Pilot archives for 2025 Q4 and 2026 Q2 could not be read, so those pilot cells are blank.</p>
+  </section>
+
+  <section class="rx-card" id="field-disclosure" data-embeddable>
+    <div class="rx-head">
+      <div>
+        <h2 class="rx-h2">Share of fields the public can see, by table</h2>
+        <p class="rx-note">Driverless reports, pooled over all quarters. Only monthly totals are published in full.</p>
+      </div>
+      <select class="dash-select" id="disc-op" aria-label="Operator">
+        <option value="Waymo">Waymo</option>
+        <option value="Zoox">Zoox</option>
+      </select>
+    </div>
+    <div class="rx-chart dash-skeleton" data-draw="disclosureChart" data-source="disclosure"></div>
+    <div class="rx-legend">
+      <span><span class="rx-swatch rx-s-public"></span>Public</span>
+      <span><span class="rx-swatch rx-s-partial"></span>Partial</span>
+      <span><span class="rx-swatch rx-s-redacted"></span>Redacted</span>
+      <span><span class="rx-swatch rx-s-withheld"></span>Withheld</span>
+    </div>
+  </section>
+
+  <section class="rx-card" id="volume" data-embeddable>
+    <div class="rx-head">
+      <div>
+        <h2 class="rx-h2">Monthly passenger trips (published in full)</h2>
+        <p class="rx-note">The service whose stoppage records are not public.</p>
+      </div>
+      <select class="dash-select" id="vol-series" aria-label="Service">
+        <option value="Deployment|Waymo|Driverless">Waymo driverless deployment</option>
+        <option value="Pilot|Zoox|Driverless">Zoox driverless pilot</option>
+      </select>
+    </div>
+    <div class="rx-chart dash-skeleton" data-draw="volumeChart" data-source="volume"></div>
+  </section>
+
+  <section class="rx-card" id="issues" data-embeddable>
+    <h2 class="rx-h2">Redaction-integrity issues</h2>
+    <p class="rx-note">Every place a public file departs from clean, cell-level redaction. No claimed data was read or reported.</p>
+    <div class="rx-scroll">
+      <table class="rx-table" data-source="issues" data-row-key="id">
+        <thead><tr><th data-field="quarter">Quarter</th><th data-field="operator">Operator</th><th data-field="program">Program</th><th data-field="service">Service</th><th data-field="table">Table</th><th data-field="issue">Issue</th></tr></thead>
+        <tbody data-draw="issuesBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="rx-details" id="method">
+    <summary>How this was measured</summary>
+    <p>Every field of every table in the CPUC's public quarterly reports was classified as public, partially redacted, redacted, or withheld (the whole table replaced by a "Data set redacted" line). A report must include stoppage data if it is in the deployment program or carried more than 300 trips in the quarter. A stoppage table counts as usable only if it was published without redaction. Data exposed by a failed redaction is not counted as usable and was not analyzed, and no record counts are shown for tables whose row count an operator claimed as confidential. The CPUC was notified of the redaction failures before publication.</p>
+    <p>Code, outputs and the full paper: <a href="https://github.com/c-dharth/robotaxi-stoppage-events">github.com/c-dharth/robotaxi-stoppage-events</a></p>
+  </details>
+</div>
+
+<script>
+  const QUARTERS = ['2025Q1', '2025Q2', '2025Q3', '2025Q4', '2026Q1', '2026Q2', '2026Q3'];
+  const SHORT = {
+    'Whole table withheld': ['Withheld', 'rx-s-withheld'],
+    'Fully redacted': ['Redacted', 'rx-s-redacted'],
+    'Partially redacted': ['Partial', 'rx-s-partial'],
+    'Public': ['Public', 'rx-s-public'],
+    'No records': ['None', 'rx-s-none'],
+    'Not filed': ['Not filed', 'rx-s-none'],
+  };
+  window.rxQuarters = QUARTERS;
+  window.rxShort = SHORT;
+
+  dash.calc('kpis', {
+    title: 'Headline counts',
+    description: 'Reports that had to include stoppage data and covered real service, how many published it unredacted, the trips and miles they cover, and the number of integrity issues.',
+    inputs: ['reports', 'issues'],
+    fn: (reports, issues) => {
+      const served = reports.filter((r) => r.served === 'True');
+      return [{
+        served_reports: served.length,
+        usable_incident: served.filter((r) => r.stoppage_incident === 'Public').length,
+        usable_fleet: served.filter((r) => r.stoppage_fleet === 'Public').length,
+        trips_millions: Math.round(d3.sum(served, (r) => +r.trips) / 1e5) / 10,
+        miles_millions: Math.round(d3.sum(served, (r) => +r.vehicle_miles) / 1e5) / 10,
+        issues: issues.length,
+      }];
+    },
+  });
+
+  function makeGrid(reports, column) {
+    const served = reports.filter((r) => r.served === 'True');
+    const names = Array.from(new Set(served.map((r) => r.report))).sort();
+    return names.map((name) => {
+      const row = { report: name };
+      for (const q of QUARTERS) {
+        const hit = served.find((r) => r.report === name && r.quarter === q);
+        row[q] = hit ? hit[column] : '';
+      }
+      return row;
+    });
+  }
+
+  dash.calc('gridIncident', {
+    title: 'Event-level stoppage table status, by report and quarter',
+    description: 'Status of the Stoppage-Incident table for each report that had to include it.',
+    inputs: ['reports'],
+    fn: (reports) => makeGrid(reports, 'stoppage_incident'),
+  });
+
+  dash.calc('gridFleet', {
+    title: 'Fleet-level stoppage table status, by report and quarter',
+    description: 'Status of the Stoppage-Fleet table for each report that had to include it.',
+    inputs: ['reports'],
+    fn: (reports) => makeGrid(reports, 'stoppage_fleet'),
+  });
+</script>
+
+<script>
+  function setNumber(el, field, fmt) {
+    const k = dash.data('kpis');
+    el.classList.remove('dash-skeleton');
+    const host = el.closest('.rx-kpi-value');
+    if (host) host.classList.remove('dash-skeleton');
+    if (k.status !== 'ok' || !k.data || !k.data.length) { el.textContent = '—'; return; }
+    const v = k.data[0][field];
+    el.textContent = fmt ? fmt(v) : String(v);
+  }
+  const fmt1 = (v) => d3.format('.1f')(v);
+  dash.draw('ledeServed', (el) => setNumber(el, 'served_reports'));
+  dash.draw('ledeUsable', (el) => setNumber(el, 'usable_incident', (v) => (v === 0 ? 'none' : String(v))));
+  dash.draw('ledeTrips', (el) => setNumber(el, 'trips_millions', fmt1));
+  dash.draw('kpiServed', (el) => setNumber(el, 'served_reports'));
+  dash.draw('kpiUsable', (el) => setNumber(el, 'usable_incident'));
+  dash.draw('kpiTrips', (el) => setNumber(el, 'trips_millions', fmt1));
+  dash.draw('kpiMiles', (el) => setNumber(el, 'miles_millions', fmt1));
+  dash.draw('kpiIssues', (el) => setNumber(el, 'issues'));
+
+  function drawGrid(el, id) {
+    const g = dash.data(id);
+    el.replaceChildren();
+    if (g.status === 'error') {
+      const tr = document.createElement('tr');
+      const td = document.createElement('td');
+      td.colSpan = 8;
+      td.textContent = 'This table could not be loaded.';
+      tr.append(td);
+      el.append(tr);
+      return;
+    }
+    if (g.status !== 'ok' || !g.data) return;
+    for (const row of g.data) {
+      const tr = document.createElement('tr');
+      const name = document.createElement('td');
+      name.className = 'rx-rowname';
+      name.textContent = row.report;
+      tr.append(name);
+      for (const q of window.rxQuarters) {
+        const td = document.createElement('td');
+        const span = document.createElement('span');
+        const s = window.rxShort[row[q]];
+        span.className = 'rx-cell ' + (s ? s[1] : 'rx-s-none');
+        span.textContent = s ? s[0] : '–';
+        td.append(span);
+        tr.append(td);
+      }
+      el.append(tr);
+    }
+  }
+  dash.draw('gridIncidentBody', (el) => drawGrid(el, 'gridIncident'));
+  dash.draw('gridFleetBody', (el) => drawGrid(el, 'gridFleet'));
+
+  dash.draw('issuesBody', (el) => {
+    const d = dash.data('issues');
+    el.replaceChildren();
+    if (d.status === 'error') {
+      const tr = document.createElement('tr');
+      const td = document.createElement('td');
+      td.colSpan = 6;
+      td.textContent = 'This table could not be loaded.';
+      tr.append(td);
+      el.append(tr);
+      return;
+    }
+    if (d.status !== 'ok') return;
+    for (const r of d.data) {
+      const tr = document.createElement('tr');
+      tr.dataset.key = r.id;
+      for (const c of ['quarter', 'operator', 'program', 'service', 'table', 'issue']) {
+        const td = document.createElement('td');
+        td.textContent = r[c];
+        if (c === 'issue') td.style.whiteSpace = 'normal';
+        tr.append(td);
+      }
+      el.append(tr);
+    }
+  });
+</script>
+
+<script>
+  const STATUS_FILL = { public: '#1b64be', partial: '#84b9f3', redacted: '#b3b3b3', withheld: '#5c5c5c' };
+  const TABLE_ORDER = ['Trips', 'Month-Level', 'Monthly Tract', 'Incidents-Complaints', 'Incidents-Location', 'Stoppage-Incident', 'Stoppage-Fleet', 'Chargers', 'Charging-Sessions'];
+
+  function tooltip(el) {
+    const tip = document.createElement('div');
+    tip.className = 'rx-tip';
+    tip.hidden = true;
+    el.append(tip);
+    return tip;
+  }
+  function placeTip(el, tip, x, y) {
+    const w = tip.offsetWidth;
+    const left = Math.max(0, Math.min(el.clientWidth - w, x + 12));
+    tip.style.left = left + 'px';
+    tip.style.top = Math.max(0, y - 36) + 'px';
+  }
+
+  dash.draw('disclosureChart', (el) => {
+    const d = dash.data('disclosure');
+    el.classList.remove('dash-skeleton');
+    el.replaceChildren();
+    if (d.status === 'error') { el.textContent = 'This chart could not be loaded.'; return; }
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const sel = document.getElementById('disc-op');
+    const op = sel ? sel.value : 'Waymo';
+    const rows = TABLE_ORDER.map((t) => d.data.find((r) => r.operator === op && r.service === 'Driverless' && r.table === t)).filter(Boolean);
+    const width = el.clientWidth || 600;
+    const labelW = Math.min(150, Math.max(110, width * 0.3));
+    const pctW = 44;
+    const rowH = 30;
+    const height = rows.length * rowH + 24;
+    const x = d3.scaleLinear().domain([0, 1]).range([labelW, width - pctW]);
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('height', height)
+      .attr('role', 'img').attr('aria-label', `Share of fields public, partially redacted, redacted or withheld in ${op} driverless reports, by table`);
+    svg.append('g').selectAll('line').data([0, 0.5, 1]).join('line')
+      .attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 0).attr('y2', rows.length * rowH)
+      .style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data([0, 0.5, 1]).join('text')
+      .attr('x', (v) => x(v)).attr('y', rows.length * rowH + 16).attr('text-anchor', 'middle').text((v) => d3.format('.0%')(v));
+    const tip = tooltip(el);
+    rows.forEach((r, i) => {
+      const y = i * rowH;
+      const total = +r.fields;
+      svg.append('text').attr('x', labelW - 8).attr('y', y + rowH / 2 + 4).attr('text-anchor', 'end').text(r.table);
+      let left = 0;
+      for (const s of ['public', 'partial', 'redacted', 'withheld']) {
+        const share = total ? +r[s] / total : 0;
+        if (share <= 0) continue;
+        const x0 = x(left);
+        const w = Math.max(0, x(left + share) - x0 - 2);
+        svg.append('rect').attr('x', x0).attr('y', y + 6).attr('width', w).attr('height', rowH - 12).attr('rx', 3)
+          .style('fill', STATUS_FILL[s])
+          .on('mousemove', (ev) => {
+            tip.hidden = false;
+            tip.textContent = `${r.table}: ${r[s]} of ${total} fields ${s}`;
+            const p = d3.pointer(ev, el);
+            placeTip(el, tip, p[0], p[1]);
+          })
+          .on('mouseleave', () => { tip.hidden = true; });
+        left += share;
+      }
+      svg.append('text').attr('x', width - pctW + 6).attr('y', y + rowH / 2 + 4)
+        .style('fill', 'var(--color-fg)').text(d3.format('.0%')(+r.share_public));
+    });
+  });
+
+  dash.draw('volumeChart', (el) => {
+    const d = dash.data('volume');
+    el.classList.remove('dash-skeleton');
+    el.replaceChildren();
+    if (d.status === 'error') { el.textContent = 'This chart could not be loaded.'; return; }
+    if (d.status !== 'ok') { el.textContent = '—'; return; }
+    const sel = document.getElementById('vol-series');
+    const [prog, op, svc] = (sel ? sel.value : 'Deployment|Waymo|Driverless').split('|');
+    const parse = d3.utcParse('%Y-%m');
+    const byMonth = new Map(d.data.filter((r) => r.program === prog && r.operator === op && r.service === svc)
+      .map((r) => [r.month, +r.trips]));
+    const months = d3.utcMonths(new Date(Date.UTC(2025, 0, 1)), new Date(Date.UTC(2026, 9, 1)));
+    const pts = months.map((m) => ({ date: m, key: d3.utcFormat('%Y-%m')(m), trips: byMonth.has(d3.utcFormat('%Y-%m')(m)) ? byMonth.get(d3.utcFormat('%Y-%m')(m)) : null }));
+    const width = el.clientWidth || 600;
+    const height = 280;
+    const fmt = d3.format('~s');
+    const maxV = d3.max(pts, (p) => p.trips) || 1;
+    const y = d3.scaleLinear().domain([0, maxV]).nice().range([height - 28, 10]);
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('height', height)
+      .attr('role', 'img').attr('aria-label', `Monthly passenger trips, ${op} ${svc.toLowerCase()} ${prog.toLowerCase()}, January 2025 to September 2026`);
+    const yAxis = svg.append('g');
+    yAxis.selectAll('text').data(y.ticks(4)).join('text').attr('x', 0).attr('y', (v) => y(v) + 4).text((v) => fmt(v));
+    let leftPad = 8;
+    yAxis.selectAll('text').each(function () { leftPad = Math.max(leftPad, this.getComputedTextLength() + 10); });
+    const x = d3.scaleUtc().domain(d3.extent(pts, (p) => p.date)).range([leftPad, width - 16]);
+    svg.insert('g', ':first-child').selectAll('line').data(y.ticks(4)).join('line')
+      .attr('x1', leftPad).attr('x2', width - 16).attr('y1', (v) => y(v)).attr('y2', (v) => y(v)).style('stroke', 'var(--cds-chart-grid)');
+    const ticks = width < 480 ? d3.utcMonth.every(6) : d3.utcMonth.every(3);
+    svg.append('g').selectAll('text').data(x.ticks(ticks)).join('text')
+      .attr('x', (v) => x(v)).attr('y', height - 8).attr('text-anchor', 'middle').text((v) => d3.utcFormat('%b %Y')(v));
+    const line = d3.line().defined((p) => p.trips !== null).x((p) => x(p.date)).y((p) => y(p.trips));
+    svg.append('path').datum(pts).attr('d', line).style('fill', 'none').style('stroke', dash.colors[0]).style('stroke-width', 2);
+    svg.append('g').selectAll('circle').data(pts.filter((p) => p.trips !== null)).join('circle')
+      .attr('cx', (p) => x(p.date)).attr('cy', (p) => y(p.trips)).attr('r', 3).style('fill', dash.colors[0]);
+    const tip = tooltip(el);
+    const guide = svg.append('line').attr('y1', 10).attr('y2', height - 28).style('stroke', 'var(--cds-chart-reference)').style('display', 'none');
+    svg.append('rect').attr('x', leftPad).attr('y', 0).attr('width', width - leftPad - 16).attr('height', height - 28)
+      .style('fill', 'transparent')
+      .on('mousemove', (ev) => {
+        const [mx] = d3.pointer(ev);
+        const t = x.invert(mx);
+        const near = pts.reduce((a, b) => (Math.abs(b.date - t) < Math.abs(a.date - t) ? b : a));
+        guide.style('display', null).attr('x1', x(near.date)).attr('x2', x(near.date));
+        tip.hidden = false;
+        tip.textContent = `${d3.utcFormat('%B %Y')(near.date)}: ${near.trips === null ? 'no readable report' : d3.format(',')(near.trips) + ' trips'}`;
+        const p = d3.pointer(ev, el);
+        placeTip(el, tip, p[0], p[1]);
+      })
+      .on('mouseleave', () => { tip.hidden = true; guide.style('display', 'none'); });
+  });
+</script>
+
+<script>
+  for (const sel of document.querySelectorAll('#grid-table')) {
+    sel.addEventListener('change', () => {
+      for (const t of document.querySelectorAll('#grid-incident')) t.hidden = sel.value !== 'incident';
+      for (const t of document.querySelectorAll('#grid-fleet')) t.hidden = sel.value !== 'fleet';
+    });
+  }
+  for (const sel of document.querySelectorAll('#disc-op')) sel.addEventListener('change', () => dash.draw('disclosureChart'));
+  for (const sel of document.querySelectorAll('#vol-series')) sel.addEventListener('change', () => dash.draw('volumeChart'));
+</script>

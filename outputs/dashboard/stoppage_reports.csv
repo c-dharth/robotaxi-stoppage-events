@@ -1,0 +1,25 @@
+report,operator,service,program,quarter,trips,vehicle_miles,required,served,stoppage_incident,stoppage_fleet,key
+Waymo · Drivered · Deployment,Waymo,Drivered,Deployment,2025Q2,0,0,True,False,No records,No records,Waymo · Drivered · Deployment · 2025Q2
+Waymo · Drivered · Deployment,Waymo,Drivered,Deployment,2025Q3,0,0,True,False,No records,No records,Waymo · Drivered · Deployment · 2025Q3
+Waymo · Drivered · Deployment,Waymo,Drivered,Deployment,2025Q4,0,0,True,False,No records,No records,Waymo · Drivered · Deployment · 2025Q4
+Waymo · Drivered · Deployment,Waymo,Drivered,Deployment,2026Q1,0,0,True,False,No records,No records,Waymo · Drivered · Deployment · 2026Q1
+Waymo · Driverless · Deployment,Waymo,Driverless,Deployment,2025Q1,1818206,11233601,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Deployment · 2025Q1
+Waymo · Driverless · Deployment,Waymo,Driverless,Deployment,2025Q2,2234912,13687743,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Deployment · 2025Q2
+Waymo · Driverless · Deployment,Waymo,Driverless,Deployment,2025Q3,2676001,17015323,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Deployment · 2025Q3
+Waymo · Driverless · Deployment,Waymo,Driverless,Deployment,2025Q4,3748532,24736248,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Deployment · 2025Q4
+Waymo · Driverless · Deployment,Waymo,Driverless,Deployment,2026Q1,3905934,26389567,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Deployment · 2026Q1
+Waymo · Driverless · Deployment,Waymo,Driverless,Deployment,2026Q2,4220075,28143285,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Deployment · 2026Q2
+Waymo · Driverless · Deployment,Waymo,Driverless,Deployment,2026Q3,4083283,33301183,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Deployment · 2026Q3
+Waymo · Drivered · Pilot,Waymo,Drivered,Pilot,2026Q1,617,31421,True,True,No records,No records,Waymo · Drivered · Pilot · 2026Q1
+Waymo · Driverless · Pilot,Waymo,Driverless,Pilot,2025Q2,6324,57537,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Pilot · 2025Q2
+Waymo · Driverless · Pilot,Waymo,Driverless,Pilot,2025Q3,6980,91929,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Pilot · 2025Q3
+Waymo · Driverless · Pilot,Waymo,Driverless,Pilot,2026Q1,6373,60514,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Pilot · 2026Q1
+Waymo · Driverless · Pilot,Waymo,Driverless,Pilot,2026Q3,62434,1288850,True,True,Whole table withheld,Fully redacted,Waymo · Driverless · Pilot · 2026Q3
+Zoox · Drivered · Pilot,Zoox,Drivered,Pilot,2025Q2,0,0,False,False,No records,No records,Zoox · Drivered · Pilot · 2025Q2
+Zoox · Drivered · Pilot,Zoox,Drivered,Pilot,2025Q3,0,0,False,False,No records,No records,Zoox · Drivered · Pilot · 2025Q3
+Zoox · Drivered · Pilot,Zoox,Drivered,Pilot,2026Q1,885,14007,True,True,Fully redacted,Not filed,Zoox · Drivered · Pilot · 2026Q1
+Zoox · Drivered · Pilot,Zoox,Drivered,Pilot,2026Q3,1330,34677,True,True,Fully redacted,Not filed,Zoox · Drivered · Pilot · 2026Q3
+Zoox · Driverless · Pilot,Zoox,Driverless,Pilot,2025Q2,2317,14909,True,True,Fully redacted,Fully redacted,Zoox · Driverless · Pilot · 2025Q2
+Zoox · Driverless · Pilot,Zoox,Driverless,Pilot,2025Q3,4278,45989,True,True,Fully redacted,Fully redacted,Zoox · Driverless · Pilot · 2025Q3
+Zoox · Driverless · Pilot,Zoox,Driverless,Pilot,2026Q1,23068,121301,True,True,Fully redacted,Fully redacted,Zoox · Driverless · Pilot · 2026Q1
+Zoox · Driverless · Pilot,Zoox,Driverless,Pilot,2026Q3,42698,209354,True,True,Partially redacted,Fully redacted,Zoox · Driverless · Pilot · 2026Q3

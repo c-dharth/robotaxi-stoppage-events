@@ -1,0 +1,16 @@
+program,quarter,operator,claims_row_count,claims_Trips,claims_Month-Level,claims_Monthly Tract,claims_Incidents-Complaints,claims_Incidents-Location,claims_Stoppage-Incident,claims_Stoppage-Fleet,claims_Chargers,claims_Charging-Sessions,declaration
+Deployment,2025Q1,Waymo,False,True,False,True,True,True,True,True,True,True,"Waymo LLC Q1 2025 AV Deployment Report Confidentiality Declaration and Attachment A (May 16, 2025).pdf"
+Deployment,2025Q2,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q2-2025 (Apr-Jun) Deployment and Pilot Reports (August 1, 2025).pdf"
+Deployment,2025Q3,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q3-2025 (Jul - Sep Reporting Period) (Submitted November 3, 2025).pdf"
+Deployment,2025Q4,Waymo,True,True,False,True,True,True,True,True,True,True,Waymo LLC Confidentiality Declaration Q4-2025 (Oct - Dec Reporting Period) (Feb 2 2026).pdf
+Deployment,2026Q1,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q1-2026 (Jan - Mar Reporting Period) (May 1, 2026).pdf"
+Deployment,2026Q2,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q2-2026 (Apr - Jun Reporting Period) (August 3, 2026).pdf"
+Deployment,2026Q3,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q3-2026 (Jul - Sep Reporting Period) (November 2, 2026).pdf"
+Pilot,2025Q2,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q2-2025 (Apr-Jun) Deployment and Pilot Reports (August 1, 2025).pdf"
+Pilot,2025Q2,Zoox,True,True,False,True,True,True,True,True,True,True,Updated Zoox CPUC Quarterly Report Q2 - Confidential Declaration and Attachment A 2.10.2026.pdf
+Pilot,2025Q3,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q3-2025 (Jul - Sep Reporting Period) (Submitted November 3, 2025).pdf"
+Pilot,2025Q3,Zoox,True,True,False,True,True,True,True,True,True,True,Updated Zoox CPUC Quarterly Report Q3 - Confidential Declaration and Attachment A 2.10.2026.pdf
+Pilot,2026Q1,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q1-2026 (Jan - Mar Reporting Period) (May 1, 2026).pdf"
+Pilot,2026Q1,Zoox,False,True,False,True,True,True,True,True,True,True,2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Confidentiality Declaration & Attachment A.pdf
+Pilot,2026Q3,Waymo,True,True,False,True,True,True,True,True,True,True,"Waymo LLC Confidentiality Declaration Q3-2026 (Jul - Sep Reporting Period) (November 2, 2026).pdf"
+Pilot,2026Q3,Zoox,True,True,False,True,True,True,True,True,True,True,2026-11-02 Zoox Q3 2026 CPUC Quarterly Report - Conf Dec Attach A.docx.pdf | 2026-11-02 Zoox Q3 2026 CPUC Quarterly Report - Confidentiality Declaration.pdf

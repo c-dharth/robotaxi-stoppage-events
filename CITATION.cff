@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this audit or its results, please cite it as below."
+title: "Mandated but Unseen: An Audit of Public Disclosure in California's Robotaxi Stoppage-Event Reporting, 2025-2026"
+authors:
+  - family-names: Vaddempudi
+    given-names: Siddhartha
+date-released: 2026-12-18
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/c-dharth/robotaxi-stoppage-events"

@@ -1,0 +1,347 @@
+archive,program,quarter,operator,service,table,sheet,disguised_excel,file
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Tensor (fka AutoX),Unspecified,Legacy,Master,False,Tensor Auto Inc CPUC AV TCP Data Report (01012026 - 03312026).xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Tensor (fka AutoX),Unspecified,Legacy,External Passengers,False,Tensor Auto Inc CPUC AV TCP Data Report (01012026 - 03312026).xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Chargers,,False,PSG0038152_2026_05_AV_ Chargers_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Charging-Sessions,,False,PSG0038152_2026_05_AV_ Charging_Sessions_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part1.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part2.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Incidents-Location,,False,PSG0038152_2026_05_AV_Incidents_Location_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Month-Level,,False,PSG0038152_2026_05_AV_Month_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Monthly Tract,,False,PSG0038152_2026_05_AV_Monthly_Tract_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Stoppage-Fleet,,False,PSG0038152_2026_05_AV_Stoppage-Fleet_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Stoppage-Incident,,False,PSG0038152_2026_05_AV_Stoppage-Incident_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Drivered,Trips,,False,PSG0038152_2026_05_AV_Trips_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Chargers,,False,PSG0038152_2026_05_AV_ Chargers_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2026_05_AV_ Charging_Sessions_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part1-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part2-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2026_05_AV_Incidents_Location_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Month-Level,,False,PSG0038152_2026_05_AV_Month_Part0.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2026_05_AV_Monthly_Tract_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Notes,,False,PSG0038152_2026_05_AV_Reference Key-Pilot.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2026_05_AV_Stoppage-Fleet_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2026_05_AV_Stoppage-Incident_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Waymo,Driverless,Trips,,False,PSG0038152_2026_05_AV_Trips_Part0-Pilot-Public.csv
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,WeRide,Unspecified,Cover,COVER,False,WeRideCorp_ Quarterly_05.1.2026.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,WeRide,Drivered,Legacy,DriveredPilotProgramReport,False,WeRideCorp_ Quarterly_05.1.2026.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,WeRide,Driverless,Legacy,DriverlessPilotProgramReport,False,WeRideCorp_ Quarterly_05.1.2026.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,WeRide,Driverless,Legacy,DriverlessPilotVehicleOccupancy,False,WeRideCorp_ Quarterly_05.1.2026.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Drivered,Cover,Cover,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Drivered.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Drivered,Trips,Trip-Level,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Drivered.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Drivered,Month-Level,Month-Level,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Drivered.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Drivered,Monthly Tract,Monthly Tract,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Drivered.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Drivered,Incidents-Complaints,Incidents-Complaints,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Drivered.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Drivered,Incidents-Location,Incidents-Location,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Drivered.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Drivered,Stoppage-Incident,Stoppage-Incident,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Drivered.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Cover,Cover,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Trips,Trip-Level,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Month-Level,Month-Level,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Monthly Tract,Monthly Tract,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Incidents-Complaints,Incidents-Complaints,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Incidents-Location,Incidents-Location,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Chargers,Chargers,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Charging-Sessions,Charging-Sessions,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Stoppage-Incident,Stoppage-Incident,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+0831bb2a-AV_Pilot_2026Q1,Pilot,2026Q1,Zoox,Driverless,Stoppage-Fleet,Stoppage-Fleet,False,(PUBLIC) 2026-05-01 Zoox Q1 2026 CPUC Quarterly Report - Data Tables Driverless.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Tensor (fka AutoX),Unspecified,Legacy,Master,False,Tensor Auto Inc CPUC AV TCP Data Report (04012025 - 06302025).xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Tensor (fka AutoX),Unspecified,Legacy,External Passengers,False,Tensor Auto Inc CPUC AV TCP Data Report (04012025 - 06302025).xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Drivered,Legacy,,False,PSG0038152_2025_08_Fleetwide Data.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Drivered,Legacy,,False,PSG0038152_2025_08_Per-Trip Passenger Count Data.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Drivered,Legacy,,False,PSG0038152_2025_08_Per-Vehicle Data.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Chargers,,False,PSG0038152_2025_08_AV_Chargers-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2025_08_AV_Charging_Sessions-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part0-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part1-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part2-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2025_08_AV_Incidents_Location-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Month-Level,,False,PSG0038152_2025_08_AV_Month_Level-Pilot.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2025_08_AV_Monthly Tract-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Notes,,False,PSG0038152_2025_08_AV_Reference Key-Pilot.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2025_08_AV_Stoppage Incident-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2025_08_AV_Stoppage-Fleet-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Waymo,Driverless,Trips,Sheet1,True,PSG0038152_2025_08_AV_Trips_Part0-Pilot-Public.csv
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,WeRide,Unspecified,Cover,COVER,False,WeRideCorp_ Quarterly_08.01.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,WeRide,Drivered,Legacy,DriveredPilotProgramReport,False,WeRideCorp_ Quarterly_08.01.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,WeRide,Driverless,Legacy,DriverlessPilotProgramReport,False,WeRideCorp_ Quarterly_08.01.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Cover,Cover,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Trips,Trip-Level,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Other,prev_check,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Month-Level,Month-Level,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Monthly Tract,Monthly Tract,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Incidents-Complaints,Incidents-Complaints,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Incidents-Location,Incidents-Location,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Chargers,Chargers,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Charging-Sessions,Charging-Sessions,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Stoppage-Incident,Stoppage-Incident,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Driverless,Stoppage-Fleet,Stoppage-Fleet,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q2.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Cover,Cover,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Trips,Trip-Level,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Month-Level,Month-Level,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Monthly Tract,Monthly Tract,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Incidents-Complaints,Incidents-Complaints,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Incidents-Location,Incidents-Location,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Chargers,Chargers,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Charging-Sessions,Charging-Sessions,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Stoppage-Incident,Stoppage-Incident,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+34c771a0-AV_Pilot_2025Q2,Pilot,2025Q2,Zoox,Drivered,Stoppage-Fleet,Stoppage-Fleet,False,CPUC Quarterly Report Drivered - 8.1.2025.xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Nuro,Drivered,Cover,Cover,False,CPUC Quarterly Drivered Reporting_Q3 2026 (1).xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Nuro,Drivered,Legacy,Q3 2026 (July-Sept),False,CPUC Quarterly Drivered Reporting_Q3 2026 (1).xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Nuro,Drivered,Legacy,Per Trip Vehicle Occupancy,False,CPUC Quarterly Drivered Reporting_Q3 2026 (1).xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Tensor (fka AutoX),Unspecified,Legacy,Master,False,Tensor Auto Inc CPUC AV TCP Data Report (07012026 - 09302026).xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Tensor (fka AutoX),Unspecified,Legacy,External Passengers,False,Tensor Auto Inc CPUC AV TCP Data Report (07012026 - 09302026).xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Chargers,,False,PSG0038152_2026_11_AV_ Chargers_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2026_11_AV_ Charging_Sessions_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part1-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part2-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2026_11_AV_Incidents_Location_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Month-Level,,False,PSG0038152_2026_11_AV_Month_Part0-Pilot.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2026_11_AV_Monthly_Tract_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Notes,,False,PSG0038152_2026_11_AV_Reference Key-pilot.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2026_11_AV_Stoppage-Fleet_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2026_11_AV_Stoppage-Incident_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Waymo,Driverless,Trips,,False,PSG0038152_2026_11_AV_Trips_Part0-Pilot-Public.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,WeRide,Unspecified,Cover,COVER,False,WeRideCorp_ Quarterly_10.30.2026 - .xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,WeRide,Drivered,Legacy,DriveredPilotProgramReport,False,WeRideCorp_ Quarterly_10.30.2026 - .xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,WeRide,Driverless,Legacy,DriverlessPilotProgramReport,False,WeRideCorp_ Quarterly_10.30.2026 - .xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,WeRide,Driverless,Legacy,DriverlessPilotVehicleOccupancy,False,WeRideCorp_ Quarterly_10.30.2026 - .xlsx
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Drivered,Cover,,False,Q3_2026_CPUC_PUBLIC_Drivered_Cover.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Drivered,Incidents-Complaints,,False,Q3_2026_CPUC_PUBLIC_Drivered_Incidents-Complaints.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Drivered,Incidents-Location,,False,Q3_2026_CPUC_PUBLIC_Drivered_Incidents-Location.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Drivered,Month-Level,,False,Q3_2026_CPUC_PUBLIC_Drivered_Month-Level.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Drivered,Monthly Tract,,False,Q3_2026_CPUC_PUBLIC_Drivered_Monthly_Tract.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Drivered,Stoppage-Incident,,False,Q3_2026_CPUC_PUBLIC_Drivered_Stoppage-Incident.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Drivered,Trips,,False,Q3_2026_CPUC_PUBLIC_Drivered_Trip-Level.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Chargers,,False,Q3_2026_CPUC_PUBLIC_Driverless_Chargers.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Charging-Sessions,,False,Q3_2026_CPUC_PUBLIC_Driverless_Charging-Sessions.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Cover,,False,Q3_2026_CPUC_PUBLIC_Driverless_Cover.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Incidents-Complaints,,False,Q3_2026_CPUC_PUBLIC_Driverless_Incidents-Complaints.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Incidents-Location,,False,Q3_2026_CPUC_PUBLIC_Driverless_Incidents-Location.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Month-Level,,False,Q3_2026_CPUC_PUBLIC_Driverless_Month-Level.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Monthly Tract,,False,Q3_2026_CPUC_PUBLIC_Driverless_Monthly_Tract.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Stoppage-Fleet,,False,Q3_2026_CPUC_PUBLIC_Driverless_Stoppage-Fleet.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Stoppage-Incident,,False,Q3_2026_CPUC_PUBLIC_Driverless_Stoppage-Incident.csv
+85a23431-AV_Pilot_2026Q3,Pilot,2026Q3,Zoox,Driverless,Trips,,False,Q3_2026_CPUC_PUBLIC_Driverless_Trip-Level.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Chargers,,False,PSG0038152_2025_05_AV_Chargers_Part0-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2025_05_AV_Charging-Sessions_Part0-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2025_05_AV_Incidents-Location_Part0-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_05_AV_Incidents_Complaints_Part1-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_05_AV_Incidents_Complaints_Part2-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_05_AV_Incidents_Complaints_Part3-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_05_AV_Incidents_Complaints_Part4-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_05_AV_Incidents_Complaints_Part5-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Month-Level,,False,PSG0038152_2025_05_AV_Month-Level_Part0.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2025_05_AV_Monthly Tract_Part0-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Notes,,False,PSG0038152_2025_05_AV_Reference Key.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2025_05_AV_Stoppage Fleet_Part0-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2025_05_AV_Stoppage Incident_Part0-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Trips,,False,PSG0038152_2025_05_AV_Trips_Part0-Public.csv
+9501034c-Waymo_Driverless_Deployment_2025_Q1,Deployment,2025Q1,Waymo,Driverless,Trips,,False,PSG0038152_2025_05_AV_Trips_Part1-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Chargers,,False,PSG0038152_2025_08_AV_Chargers.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Charging-Sessions,,False,PSG0038152_2025_08_AV_Charging_Sessions.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Incidents-Location,,False,PSG0038152_2025_08_AV_Incidents_Location.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Month-Level,,False,PSG0038152_2025_08_AV_Month_Level.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Monthly Tract,,False,PSG0038152_2025_08_AV_Monthly Tract.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Stoppage-Fleet,,False,PSG0038152_2025_08_AV_Stoppage_Fleet.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Stoppage-Incident,,False,PSG0038152_2025_08_AV_Stoppage_Incident.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Drivered,Trips,,False,PSG0038152_2025_08_AV_Trip_Level.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Chargers,,False,PSG0038152_2025_08_AV_ Chargers-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2025_08_AV_ Charging_Sessions-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2025_08_AV_ Incidents_Location-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Month-Level,,False,PSG0038152_2025_08_AV_ Month_Level-Deployment.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2025_08_AV_ Monthly Tract-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2025_08_AV_ Stoppage Incident-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2025_08_AV_ Stoppage_Fleet-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part1-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part2-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part3-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part4-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_08_AV_Incidents_Complaints_Part5-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Trips,,False,PSG0038152_2025_08_AV_Trips_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Trips,,False,PSG0038152_2025_08_AV_Trips_Part1-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Trips,,False,PSG0038152_2025_08_AV_Trips_Part2-Deployment-Public.csv
+Waymo_Deployment_2025Q2_3,Deployment,2025Q2,Waymo,Driverless,Notes,,False,PSG0038152_2025_08_AV_Trips_Reference Key-Deployment.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Chargers,,False,PSG0038152_2025_11_AV_Chargers-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2025_11_AV_Charging_Sessions-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part1-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part2-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part3-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part4-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part5-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2025_11_AV_Incidents_Location-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Month-Level,,False,PSG0038152_2025_11_AV_Month_Level-Deployment.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2025_11_AV_Monthly_Tract-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Notes,,False,PSG0038152_2025_11_AV_Reference_Key-Deployment.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2025_11_AV_Stoppage_Fleet-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Trips,,False,PSG0038152_2025_11_AV_Trips_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Trips,,False,PSG0038152_2025_11_AV_Trips_Part1-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Trips,,False,PSG0038152_2025_11_AV_Trips_Part2-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2025_11_Stoppage_Incident_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Chargers,,False,PSG0038152_2025_11_AV_Chargers.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Charging-Sessions,,False,PSG0038152_2025_11_AV_Charging_Sessions.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Incidents-Location,,False,PSG0038152_2025_11_AV_Incidents_Location.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Month-Level,,False,PSG0038152_2025_11_AV_Month_Level.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Monthly Tract,,False,PSG0038152_2025_11_AV_Monthly_Tract.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Stoppage-Fleet,,False,PSG0038152_2025_11_AV_Stoppage_Fleet.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Stoppage-Incident,,False,PSG0038152_2025_11_AV_Stoppage_Incident.csv
+Waymo_Deployment_2025Q3_3,Deployment,2025Q3,Waymo,Drivered,Trips,,False,PSG0038152_2025_11_AV_Trip_Level.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Chargers,,False,PSG0038152_2026_02_AV_Chargers_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Charging-Sessions,,False,PSG0038152_2026_02_AV_Charging-Sessions_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents-Complaints_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Incidents-Location,,False,PSG0038152_2026_02_AV_Incidents-Location_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Month-Level,,False,PSG0038152_2026_02_AV_Month-Level_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Monthly Tract,,False,PSG0038152_2026_02_AV_Monthly Tract_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Stoppage-Fleet,,False,PSG0038152_2026_02_AV_Stoppage-Fleet_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Stoppage-Incident,,False,PSG0038152_2026_02_AV_Stoppage-Incident_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Drivered,Trips,,False,PSG0038152_2026_02_AV_Trip-Level_Part0.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Chargers,,False,PSG0038152_2026_02_AV_Chargers_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2026_02_AV_Charging-Sessions_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2026_02_AV_Incidents-Location_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents_Complaints_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents_Complaints_Part1-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents_Complaints_Part2-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents_Complaints_Part3-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents_Complaints_Part4-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents_Complaints_Part5-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_02_AV_Incidents_Complaints_Part6-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Month-Level,,False,PSG0038152_2026_02_AV_Month-Level_Part0-Deployment.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2026_02_AV_Monthly-Tract_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Notes,,False,PSG0038152_2026_02_AV_Reference Key-Deployment.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2026_02_AV_Stoppage-Fleet_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Trips,,False,PSG0038152_2026_02_AV_Trips_Part0-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Trips,,False,PSG0038152_2026_02_AV_Trips_Part1-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Trips,,False,PSG0038152_2026_02_AV_Trips_Part2-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Trips,,False,PSG0038152_2026_02_AV_Trips_Part3-Deployment-Public.csv
+Waymo_Deployment_2025Q4_3,Deployment,2025Q4,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2026_02_Stoppage_Incident_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Chargers,,False,PSG0038152_2026_05_AV_ Chargers_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Charging-Sessions,,False,PSG0038152_2026_05_AV_ Charging_Sessions_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Incidents-Location,,False,PSG0038152_2026_05_AV_Incidents_Location_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Month-Level,,False,PSG0038152_2026_05_AV_Month_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Monthly Tract,,False,PSG0038152_2026_05_AV_Monthly_Tract_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Stoppage-Fleet,,False,PSG0038152_2026_05_AV_Stoppage-Fleet_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Stoppage-Incident,,False,PSG0038152_2026_05_AV_Stoppage-Incident_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Drivered,Trips,,False,PSG0038152_2026_05_AV_Trips_Part0.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Chargers,,False,PSG0038152_2026_05_AV_ Chargers_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2026_05_AV_ Charging_Sessions_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part1-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part2-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part3-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part4-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part5-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_05_AV_Incidents_Complaints_Part6-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2026_05_AV_Incidents_Location_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Month-Level,,False,PSG0038152_2026_05_AV_Month_Part0-Deployment.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2026_05_AV_Monthly_Tract_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Notes,,False,PSG0038152_2026_05_AV_Reference Key-Deployment.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2026_05_AV_Stoppage-Fleet_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2026_05_AV_Stoppage-Incident_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Trips,,False,PSG0038152_2026_05_AV_Trips_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Trips,,False,PSG0038152_2026_05_AV_Trips_Part1-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Trips,,False,PSG0038152_2026_05_AV_Trips_Part2-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Trips,,False,PSG0038152_2026_05_AV_Trips_Part3-Deployment-Public.csv
+Waymo_Deployment_2026Q1_3,Deployment,2026Q1,Waymo,Driverless,Trips,,False,PSG0038152_2026_05_AV_Trips_Part4-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Chargers,,False,PSG0038152_2026_08_AV_ Chargers_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2026_08_AV_ Charging_Sessions_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_08_AV_Incidents_Complaints_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_08_AV_Incidents_Complaints_Part1-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_08_AV_Incidents_Complaints_Part2-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_08_AV_Incidents_Complaints_Part3-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_08_AV_Incidents_Complaints_Part4-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_08_AV_Incidents_Complaints_Part5-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_08_AV_Incidents_Complaints_Part6-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2026_08_AV_Incidents_Location_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Month-Level,,False,PSG0038152_2026_08_AV_Month_Part0-Deployment.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2026_08_AV_Monthly_Tract_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Notes,,False,PSG0038152_2026_08_AV_Reference Key-Deployment.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2026_08_AV_Stoppage-Fleet_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2026_08_AV_Stoppage-Incident_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Trips,,False,PSG0038152_2026_08_AV_Trips_Part0-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Trips,,False,PSG0038152_2026_08_AV_Trips_Part1-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Trips,,False,PSG0038152_2026_08_AV_Trips_Part2-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Trips,,False,PSG0038152_2026_08_AV_Trips_Part3-Deployment-Public.csv
+Waymo_Deployment_2026Q2_3,Deployment,2026Q2,Waymo,Driverless,Trips,,False,PSG0038152_2026_08_AV_Trips_Part4-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Chargers,,False,PSG0038152_2026_11_AV_ Chargers_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2026_11_AV_ Charging_Sessions_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part1-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part2-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part3-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part4-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part5-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part6-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2026_11_AV_Incidents_Complaints_Part7-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2026_11_AV_Incidents_Location_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Month-Level,,False,PSG0038152_2026_11_AV_Month_Part0-Deployment.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2026_11_AV_Monthly_Tract_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Notes,,False,PSG0038152_2026_11_AV_Reference Key-Deployment.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2026_11_AV_Stoppage-Fleet_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2026_11_AV_Stoppage-Incident_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Trips,,False,PSG0038152_2026_11_AV_Trips_Part0-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Trips,,False,PSG0038152_2026_11_AV_Trips_Part1-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Trips,,False,PSG0038152_2026_11_AV_Trips_Part2-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Trips,,False,PSG0038152_2026_11_AV_Trips_Part3-Deployment-Public.csv
+c4a47494-Waymo_Deployment_2026Q3,Deployment,2026Q3,Waymo,Driverless,Trips,,False,PSG0038152_2026_11_AV_Trips_Part4-Deployment-Public.csv
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Tensor (fka AutoX),Unspecified,Legacy,Master,False,AutoX Technologies Inc CPUC AV TCP Data Report (01012025-03312025).xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Tensor (fka AutoX),Unspecified,Legacy,External Passengers,False,AutoX Technologies Inc CPUC AV TCP Data Report (01012025-03312025).xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Waymo,Drivered,Legacy,,False,PSG0038152_2025_02_Drivered AV Pilot Data Appendix (Q1 2025) (May 16) - Per-Vehicle Data.csv
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Waymo,Drivered,Legacy,,False,PSG0038152_2025_02_Drivered AV Pilot Data Appendix (Q1 2025) (May 16)-Fleetwide Data.csv
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Waymo,Drivered,Legacy,,False,PSG0038152_2025_02_Drivered AV Pilot Data Appendix (Q1 2025) (May 16)Per-Trip Passenger Count Data.csv
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Waymo,Driverless,Legacy,,False,PSG0038152_2025_05_Driverless AV Pilot Data Appendix (Q1 2025) (May 16)-Fleetwide Data.csv
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Waymo,Driverless,Legacy,,False,PSG0038152_2025_05_Driverless AV Pilot Data Appendix (Q1 2025) (May 16)-Per Trip Passenger Data.csv
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Waymo,Driverless,Legacy,,False,PSG0038152_2025_05_Driverless Pilot Data Appendix (Q1 2025) (May 16)- Per Vehicle Data.csv
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,WeRide,Unspecified,Cover,COVER,False,WeRideCorp_ Quarterly_05.01.2025_Revised.xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,WeRide,Drivered,Legacy,DriveredPilotProgramReport,False,WeRideCorp_ Quarterly_05.01.2025_Revised.xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,WeRide,Driverless,Legacy,DriverlessPilotProgramReport,False,WeRideCorp_ Quarterly_05.01.2025_Revised.xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,WeRide,Driverless,Legacy,DriverlessPilotVehicleOccupancy,False,WeRideCorp_ Quarterly_05.01.2025_Revised.xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Zoox,Unspecified,Cover,COVER,False,Zoox Quarterly 5.1.2025.xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Zoox,Drivered,Legacy,DriveredPilotProgramReport,False,Zoox Quarterly 5.1.2025.xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Zoox,Driverless,Legacy,DriverlessPilotProgramReport,False,Zoox Quarterly 5.1.2025.xlsx
+df328511-AV_Pilot_-_2025_Q1,Pilot,2025Q1,Zoox,Driverless,Legacy,DriverlessPilotVehicleOccupancy,False,Zoox Quarterly 5.1.2025.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Tensor (fka AutoX),Unspecified,Legacy,Master,False,Tensor Auto Inc CPUC AV TCP Data Report (07012025 - 09302025).xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Tensor (fka AutoX),Unspecified,Legacy,External Passengers,False,Tensor Auto Inc CPUC AV TCP Data Report (07012025 - 09302025).xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Drivered,Legacy,,False,PSG0038152_2025_11_AV_Fleetwide_Data.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Drivered,Legacy,,False,PSG0038152_2025_11_AV_Per_Trip_Passenger_Count_Data.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Drivered,Legacy,,False,PSG0038152_2025_11_AV_Per_Vehicle_Data.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Chargers,,False,PSG0038152_2025_11_AV_Chargers-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Charging-Sessions,,False,PSG0038152_2025_11_AV_Charging_Sessions-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part0-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part1-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Incidents-Complaints,,False,PSG0038152_2025_11_AV_Incidents_Complaints_Part2-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Incidents-Location,,False,PSG0038152_2025_11_AV_Incidents_Location-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Month-Level,,False,PSG0038152_2025_11_AV_Month_Level-Pilot.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Monthly Tract,,False,PSG0038152_2025_11_AV_Monthly_Tract-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Notes,,False,PSG0038152_2025_11_AV_Reference_Key-Pilot.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Stoppage-Fleet,,False,PSG0038152_2025_11_AV_Stoppage_Fleet-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Stoppage-Incident,,False,PSG0038152_2025_11_AV_Stoppage_Incidents_Part0-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Waymo,Driverless,Trips,,False,PSG0038152_2025_11_AV_Trips_Part0-Pilot-Public.csv
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,WeRide,Unspecified,Cover,COVER,False,WeRideCorp_ Quarterly_11.1.2025.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,WeRide,Drivered,Legacy,DriveredPilotProgramReport,False,WeRideCorp_ Quarterly_11.1.2025.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,WeRide,Driverless,Legacy,DriverlessPilotProgramReport,False,WeRideCorp_ Quarterly_11.1.2025.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Cover,Cover,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Trips,Trip-Level,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Month-Level,Month-Level,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Monthly Tract,Monthly Tract,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Incidents-Complaints,Incidents-Complaints,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Incidents-Location,Incidents-Location,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Chargers,Chargers,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Charging-Sessions,Charging-Sessions,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Stoppage-Incident,Stoppage-Incident,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Driverless,Stoppage-Fleet,Stoppage-Fleet,False,(PUBLIC) Updated Zoox CPUC Quarterly Report Driverless Q3.xlsx
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Cover,Cover,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Trips,Trip-Level,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Month-Level,Month-Level,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Monthly Tract,Monthly Tract,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Incidents-Complaints,Incidents-Complaints,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Incidents-Location,Incidents-Location,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Chargers,Chargers,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Charging-Sessions,Charging-Sessions,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Stoppage-Incident,Stoppage-Incident,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
+fc121519-AV_Pilot_2025Q3,Pilot,2025Q3,Zoox,Drivered,Stoppage-Fleet,Stoppage-Fleet,False,"CPUC Quarterly Report Drivered - November 3, 2025.xlsx"
