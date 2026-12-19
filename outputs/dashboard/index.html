@@ -313,13 +313,18 @@
     const op = sel ? sel.value : 'Waymo';
     const rows = TABLE_ORDER.map((t) => d.data.find((r) => r.operator === op && r.service === 'Driverless' && r.table === t)).filter(Boolean);
     const width = el.clientWidth || 600;
-    const labelW = Math.min(150, Math.max(110, width * 0.3));
     const pctW = 44;
     const rowH = 30;
     const height = rows.length * rowH + 24;
-    const x = d3.scaleLinear().domain([0, 1]).range([labelW, width - pctW]);
     const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${width} ${height}`).attr('height', height)
       .attr('role', 'img').attr('aria-label', `Share of fields public, partially redacted, redacted or withheld in ${op} driverless reports, by table`);
+    // Size the label column from the widest table name as drawn, so no name is cut.
+    const probe = svg.append('g').selectAll('text').data(rows).join('text').text((r) => r.table);
+    let labelW = 0;
+    probe.each(function () { labelW = Math.max(labelW, this.getComputedTextLength()); });
+    probe.remove();
+    labelW = Math.min(Math.ceil(labelW) + 12, width * 0.55);
+    const x = d3.scaleLinear().domain([0, 1]).range([labelW, width - pctW]);
     svg.append('g').selectAll('line').data([0, 0.5, 1]).join('line')
       .attr('x1', (v) => x(v)).attr('x2', (v) => x(v)).attr('y1', 0).attr('y2', rows.length * rowH)
       .style('stroke', 'var(--cds-chart-grid)');
