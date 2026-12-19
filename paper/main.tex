@@ -64,7 +64,7 @@ robotaxi that stops in a travel lane, a crosswalk or an intersection and cannot
 move on without remote or in-person help can block traffic, transit vehicles
 and emergency responders. Research on recovering immobilized vehicles has relied
 largely on simulation \cite{bao2025} and individual incident case studies
-\cite{nrel2025}; field data on how often vehicles get stuck has not been
+\cite{nrel2025}; field data on how often vehicles are immobilized has not been
 public.
 
 In November 2024 the CPUC adopted Decision 24-11-002, which requires operators
@@ -74,6 +74,12 @@ events} quarterly, both event by event and as fleet-level summaries
 \cite{cpucqr}. Operators may, however, ask for parts of their filings to be
 kept confidential under General Order 66-D, and the CPUC redacts the claimed
 fields in the posted files while it reviews those claims \cite{cpucqr}.
+The decision itself leaves open whether the stoppage data will be released: it
+says public release of confidential-claimed data depends on how the trade-secret
+and privacy claims are resolved \cite{cpuc2024d}, and General Order 66-D places
+the burden on the submitter to justify each claim \cite{go66d}. Claiming
+confidentiality is therefore a permitted step, not a violation, and this paper
+does not assess whether any claim is justified.
 
 This paper asks a simple question: \emph{of the data California now requires,
 how much can the public actually see?} We answer it with a field-level audit of
@@ -220,8 +226,8 @@ These reports cover \TripsServedM{} million passenger trips and
 \VMTServedM{} million vehicle miles (Waymo's driverless deployment alone
 accounts for \WaymoTripsM{} million trips and \WaymoVMTM{} million miles).
 For all of that service, the public record cannot answer how often robotaxis
-got stuck, where, for how long, or how often a person had to come and move the
-vehicle.
+stopped and needed help, where, for how long, or how often a person had to come
+and move the vehicle.
 
 \begin{figure}[t]
 \centering
@@ -332,7 +338,7 @@ the Zoox series are quarters whose archives could not be read.}
 California's stoppage rule was adopted so that the public could understand the
 safety effects of robotaxi service interruptions \cite{cpuc2024press}. For the
 period studied, that goal is not met in the public record: the data exists and
-is filed with the regulator, but none of it is visible. This follows from
+is filed with the regulator, but none of it is publicly usable. This follows from
 the review process rather than from any single operator: claimed fields are
 redacted while under review, and the CPUC's reporting page described the claims
 for this period as under review.
@@ -358,7 +364,7 @@ of a percent).
 
 \section{Conclusion}
 
-California requires robotaxi operators to report when their vehicles get stuck,
+California requires robotaxi operators to report stoppage events,
 but from 2025Q1 to 2026Q3 none of that data reached the public in usable form,
 while the service it describes grew to more than a million trips a month. The
 gap reflects confidentiality claims that remain under review, and redaction
@@ -378,6 +384,13 @@ California Public Utilities Commission.
 for Autonomous Vehicles Deployment and Pilot Programs. Rulemaking 12-12-011.
 \newblock Adopted November 7, 2024; issued November 12, 2024.
 \newblock \url{https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M546/K031/546031802.PDF}
+
+\bibitem{go66d}
+California Public Utilities Commission.
+\newblock General Order 66-D, Revision 3: Procedures for submission of information
+with claims of confidentiality and for the release of information, including
+under the California Public Records Act.
+\newblock \url{https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M549/K067/549067294.PDF}
 
 \bibitem{cpuc2024press}
 California Public Utilities Commission.

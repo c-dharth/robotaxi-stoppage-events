@@ -22,7 +22,7 @@ This project measures **how much of the required data the public can actually se
 
 - **Waymo** replaced its stoppage table with a one-line "Data set redacted" placeholder in all 11 driverless reports, instead of redacting cell by cell as the CPUC's posting guidance describes. In 10 of them, the file still has one blank line per record, so the event count Waymo claimed as confidential is visible.
 - **Zoox** redacted every stoppage field, except in its 2026 Q3 filing. There, a failed redaction exposed a substantial share of rows in three tables, including rider trip data Zoox's own declaration calls privacy-sensitive. **This project does not use or publish any of that data, and the CPUC was notified before publication.**
-- Public service grew fast while the stoppage data stayed hidden: Waymo's driverless deployment went from 550,457 trips in January 2025 to 1,528,823 in September 2026.
+- Public service grew fast while the stoppage data stayed unusable to the public: Waymo's driverless deployment went from 550,457 trips in January 2025 to 1,528,823 in September 2026.
 
 ![Stoppage table status by report and quarter](outputs/figures/fig2_stoppage_disclosure_grid.png)
 
